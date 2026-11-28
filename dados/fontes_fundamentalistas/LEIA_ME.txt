@@ -1,0 +1,14 @@
+FONTES PARA O RELATÓRIO DO PROJETO
+
+As planilhas oficiais do RI e o comunicado da Petrobras foram preservados sem alteração.
+O TXT é um recorte literal do COTAHIST oficial já consultado, com os cinco registros de 30/12/2020 usados na conferência de preços.
+
+Consulte manifesto_fontes.json para URLs, data de consulta, hashes SHA-256 e páginas/abas/linhas dos dados.
+As demonstrações anuais e os ITRs continuam em dados_empresas/, nos caminhos catalogados no manifesto; não foram duplicados.
+
+Para citar: empresa emissora, título do documento, período/data, página ou aba/linhas, URL e data de acesso registrada no manifesto.
+As páginas dos PDFs contam a capa como página 1.
+
+Na análise, os pagamentos são selecionados pela data de pagamento no Brasil, entre 01/01/2020 e 31/12/2020.
+Para ITUB4, usar coluna F (bruto), não G (líquido). Para PETR4, usar coluna T (bruto), não U (líquido), com o complemento do comunicado para a atualização Selic do dividendo de 15/12/2020.
+O notebook mantém as entradas transcritas manualmente e não precisa ler estas fontes para executar.

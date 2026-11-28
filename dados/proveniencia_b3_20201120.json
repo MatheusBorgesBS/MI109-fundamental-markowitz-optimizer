@@ -1,0 +1,33 @@
+{
+  "fonte": "B3 — COTAHIST anual 2020, mercado à vista (010), lote padrão (02)",
+  "url_download": "https://bvmf.bmfbovespa.com.br/InstDados/SerHist/COTAHIST_A2020.ZIP",
+  "pagina_fonte": "https://www.b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/historico/mercado-a-vista/cotacoes-historicas/",
+  "url_layout": "https://www.b3.com.br/data/files/33/67/B9/50/D84057102C784E47AC094EA8/SeriesHistoricas_Layout.pdf",
+  "coleta_utc": "2026-11-28T19:56:57+00:00",
+  "arquivo_zip_sha256": "86442168939b9da7b3cc1ec1662c333ee5ab4c75f2be1865b5bf55ba4c52168f",
+  "arquivo_zip_bytes": 37181542,
+  "membro_zip": "COTAHIST_A2020.TXT",
+  "cabecalho_original": "00COTAHIST.2020BOVESPA 20201230",
+  "linhas_no_membro_zip": [
+    259806,
+    261387,
+    263105,
+    264679,
+    265720
+  ],
+  "recorte_arquivo": "cotahist_b3_20201120_cinco_acoes.txt",
+  "recorte_sha256": "abfddc444699d121523b1c86c51cdd599a8fdb5ce969c72cca7b25d27e6153a4",
+  "base_original_arquivo": "base_yahoo_triagem_preservada.csv",
+  "base_original_sha256": "cfcbf9cf7b80f610b7944420c03cb10f69af686538ced1a809c110720396448d",
+  "base_original_coleta": "2026-11-28T16:24:27-03:00",
+  "base_original_origem": "Snapshot dos dados Yahoo usados na execução da seção eliminatória anterior; preservados sem nova consulta.",
+  "mapeamento_historico": {
+    "EMBJ3.SA": "EMBR3",
+    "ITUB4.SA": "ITUB4",
+    "PETR4.SA": "PETR4",
+    "SUZB3.SA": "SUZB3",
+    "VULC3.SA": "VULC3"
+  },
+  "fonte_mapeamento_embraer": "https://www.sec.gov/Archives/edgar/data/1355444/000129281425003530/erj20251013_6k.htm",
+  "tratamento_ajustes": "COTAHIST não fornece Adj Close. Nenhum fator de ajuste é inferido; campo permanece ausente em 20/11/2020."
+}

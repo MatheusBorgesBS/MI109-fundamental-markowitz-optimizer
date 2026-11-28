@@ -1,0 +1,119 @@
+{
+  "consulta_utc": "2026-11-28T22:35:56+00:00",
+  "objetivo": "Fontes oficiais para os indicadores fundamentalistas e relatório do projeto; pagamentos de 2020 e preços de 30/12/2020.",
+  "fontes": [
+    {
+      "id": "RI_ITAU_PROVENTOS",
+      "arquivo_local": "dados/fontes_fundamentalistas/itau_historico_dividendos_jcp.xlsx",
+      "url": "https://api.mziq.com/mzfilemanager/v2/d/42787847-4cf6-4461-94a5-40ed237dca33/7a6660b0-44e8-a72b-caf9-013b23915437?origin=2",
+      "consulta_utc": "2026-11-28T22:35:56+00:00",
+      "sha256": "b9199fcf0f4e4a2f5572f81d82fd5aff138716eea8c9b63d78f011f0407ad08f",
+      "localizacao_dos_dados": "Aba Histórico de dividendos e JCP, linhas 75–90. Coluna D: pagamento; E: natureza; F: bruto. Nota linha 258: valores não ajustados por bonificação/grupamento/desdobramento.",
+      "uso": "16 pagamentos de ITUB4 em 2020, R$ 1,27716 brutos/ação.",
+      "pagina_ri": "https://migr-itau.mz-customers.com/relacoes-com-investidores/informacoes-ao-mercado/dividendos-e-jcp/"
+    },
+    {
+      "id": "RI_PETRO_PROVENTOS",
+      "arquivo_local": "dados/fontes_fundamentalistas/petrobras_historico_dividendos_jcp.xlsx",
+      "url": "https://filemanager-cdn.mziq.com/published/25fdf098-34f5-4608-b7fa-17d60b2de47d/3120cd40-5129-4e80-b59e-ac0f8e437546",
+      "consulta_utc": "2026-11-28T22:35:56+00:00",
+      "sha256": "fe5553c456f36e3a852a1f049f42f6ffa8105a577e49d71f0eab07bb3ca44a5b",
+      "localizacao_dos_dados": "Aba português (ON PETR3) (PN PETR4), PN: linhas 73–75; Q pagamento; T bruto; V natureza. U é líquido e não foi usado.",
+      "uso": "Dois JCP em 07/02/2020 e dividendo em 15/12/2020; ajuste bruto do dividendo confirmado no comunicado.",
+      "pagina_ri": "https://www.investidorpetrobras.com.br/acoes-dividendos-e-dividas/dividendos-e-jcp/"
+    },
+    {
+      "id": "RI_PETRO_COMUNICADO_20201210",
+      "arquivo_local": "dados/fontes_fundamentalistas/petrobras_comunicado_pagamento_2020-12-10.pdf",
+      "url": "https://api.mziq.com/mzfilemanager/v2/d/25fdf098-34f5-4608-b7fa-17d60b2de47d/af70be2e-5e65-4b33-fd4b-5d8929a95ba2?origin=1",
+      "consulta_utc": "2026-11-28T22:35:56+00:00",
+      "sha256": "8ca711dc9a77e1ca4008804b41efb8174b9f6a58489cafea6f28762d1ee6e197",
+      "localizacao_dos_dados": "Página 1, tabela Preferred Shares (PN). Documento de 10/12/2020, pagamento de 15/12/2020.",
+      "uso": "Principal R$ 0,000449 + atualização Selic R$ 0,000012 = bruto pago R$ 0,000461 por PN.",
+      "publicacao": "2020-12-10",
+      "versao_sec": "https://www.sec.gov/Archives/edgar/data/1119639/000129281420004728/pbra20201210_6k.htm"
+    },
+    {
+      "id": "B3_20201230",
+      "arquivo_local": "dados/fontes_fundamentalistas/cotahist_b3_20201230_cinco_acoes.txt",
+      "url": "https://bvmf.bmfbovespa.com.br/InstDados/SerHist/COTAHIST_A2020.ZIP",
+      "consulta_utc": "2026-11-28T22:35:56+00:00",
+      "sha256": "6bf5cd48d1bdc3941b8d70933b2c6551c4aa135b3a03831cccf1caab945015ed",
+      "localizacao_dos_dados": "COTAHIST_A2020.TXT: registro 01, BDI 02, mercado 010. PREULT: posições 109–121 /100; fator de cotação 1.",
+      "uso": "Cotações nominais de ITUB3, ITUB4, PETR3, PETR4 e VULC3 em 30/12/2020; VULC3 = R$ 7,99 adotado nos indicadores, substituindo o preço anterior do Yahoo.",
+      "arquivo_origem": "COTAHIST_A2020.ZIP",
+      "sha256_zip_origem": "86442168939b9da7b3cc1ec1662c333ee5ab4c75f2be1865b5bf55ba4c52168f",
+      "linhas_no_membro_zip": [
+        290069,
+        290082,
+        291707,
+        291720,
+        294181
+      ],
+      "observacao": "Recorte literal do ZIP oficial já consultado; ZIP integral não duplicado no projeto."
+    },
+    {
+      "id": "VA",
+      "arquivo_local": "dados_empresas/Vulcabras/ITR-4T20.pdf",
+      "sha256": "196c3ecbe33c7a49c4f805b5fe0fb553b751ccfc734c37452be795f9b84ccafc",
+      "localizacao_dos_dados": "PL p. 7; lucro/receita p. 8; proventos pp. 10–12; ações p. 69",
+      "periodo": "Anual 2020",
+      "data_documental": "Aprovação 09/03/2021, p. 20; auditor p. 6; publicação exata não indicada",
+      "observacao": "Documento fornecido no projeto; não duplicado."
+    },
+    {
+      "id": "EA",
+      "arquivo_local": "dados_empresas/embraer/DFP 2020.pdf",
+      "sha256": "1088987a13dde77f68f2a687f83069e9ed32fbae1bb113659634efbcdff237c2",
+      "localizacao_dos_dados": "PL p. 20; lucro/receitas consolidadas 2019–2020 p. 21; preço p. 49; ações p. 143",
+      "periodo": "Anual 2020",
+      "data_documental": "Arquivamento indicado p. 157; aprovação 18/03/2021 p. 63",
+      "observacao": "Documento fornecido no projeto; não duplicado."
+    },
+    {
+      "id": "IA",
+      "arquivo_local": "dados_empresas/itau/demonstrações contábeis completas em IFRS (1).pdf",
+      "sha256": "044eebc18bd9f6fdce7bb1511ceaa86b4e4626c4b1742f509bfa51148b2da67e",
+      "localizacao_dos_dados": "PL p. 21; lucro/produto bancário p. 22; ações p. 82; proventos p. 83; LPA p. 92",
+      "periodo": "Anual 2020",
+      "data_documental": "Carta datada de 01/02/2021 p. 9; aprovação p. 18; publicação exata não indicada",
+      "observacao": "Documento fornecido no projeto; não duplicado."
+    },
+    {
+      "id": "PA",
+      "arquivo_local": "dados_empresas/petrobras/Demonstrações Financeiras 4T20.pdf",
+      "sha256": "b0dfff46fdc3107020a0d3840bb6940e8ffa0d83dabe5102ca86191e0be25cfd",
+      "localizacao_dos_dados": "PL p. 3; lucro/receita p. 4; ações pp. 100–101; proventos pp. 102–103",
+      "periodo": "Anual 2020",
+      "data_documental": "Autorização de divulgação 24/02/2021 p. 14; publicação exata não indicada",
+      "observacao": "Documento fornecido no projeto; não duplicado."
+    },
+    {
+      "id": "SA",
+      "arquivo_local": "dados_empresas/suzano/2020-12-DFP2020-PT_BOVESPA_09.02.2021_V8_FINAL_DF-RA-Release.pdf",
+      "sha256": "39d4cc28f9f4881bcd47ced9b018daf0efbbd90bec18b61e2d46833c5691ae88",
+      "localizacao_dos_dados": "PL p. 4; lucro/receita p. 5; preço/ações/dividendos p. 113; tesouraria p. 115",
+      "periodo": "Anual 2020",
+      "data_documental": "Release p. 151; pareceres pp. 132–138",
+      "observacao": "Documento fornecido no projeto; não duplicado."
+    },
+    {
+      "id": "V1",
+      "arquivo_local": "dados_empresas/Vulcabras/b94f8e24-4688-462c-be3f-56aa0322f596_itr vulcabras azaleia - sem rad assinada.pdf",
+      "sha256": "62f4bc8c006030a1f5c4224e3dea8122c36c701f3e51082d618b471b3e387fbe",
+      "localizacao_dos_dados": "BP p. 5; DRE p. 6; CAGR projetado p. 37",
+      "periodo": "1T20",
+      "data_documental": "Aprovação 08/06/2020 p. 16; auditor p. 4; publicação exata não indicada",
+      "observacao": "Documento fornecido no projeto; não duplicado."
+    },
+    {
+      "id": "V3",
+      "arquivo_local": "dados_empresas/Vulcabras/ITR-3T20.pdf",
+      "sha256": "c760499463fece4aeb8dd3a4569b18aa237e7de3e9cc86fbdf5b8e675589162d",
+      "localizacao_dos_dados": "Ações p. 84; DRE 9M/3T p. 43; BP p. 42",
+      "periodo": "3T20",
+      "data_documental": "Divulgação: release p. 4; aprovação p. 54",
+      "observacao": "Documento fornecido no projeto; não duplicado."
+    }
+  ]
+}
