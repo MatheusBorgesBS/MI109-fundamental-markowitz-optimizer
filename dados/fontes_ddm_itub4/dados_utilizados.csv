@@ -1,0 +1,19 @@
+variavel,valor,unidade,fonte_id,referencia
+preco_itub4,31.63,BRL/ação,B3,30/12/2020
+beta_setorial,0.658743811991678,adimensional,BETA,05/01/2020
+rf_usd,0.0093,fração a.a. nominal USD,TREASURY,30/12/2020
+erp_maduro,0.0449,fração a.a.,ERP,01/12/2020
+crp_brasil,0.04414189667705352,fração a.a.,CRP,01/07/2020
+inflacao_brl,0.0325,fração a.a. IPCA,FOCUS,projeção 2023 em 24/12/2020
+pib_real_referencia,0.025,fração a.a.,FOCUS,projeção 2023 em 24/12/2020
+inflacao_usd,0.02,fração a.a. PCE,FED,"longo prazo, 16/12/2020"
+lucro_controladores_2019,27113000000,BRL,ITAU_2019,2019
+pl_controladores_2019,136925000000,BRL,ITAU_2019,31/12/2019
+proventos_brutos_resultado_2019,19597000000,BRL,ITAU_2019,2019
+acoes_on,4958290359,ações,ITAU_3T20,30/09/2020
+acoes_pn,4845844989,ações,ITAU_3T20,30/09/2020
+tesouraria_on,0,ações,ITAU_3T20,30/09/2020
+tesouraria_pn,41678452,ações,ITAU_3T20,30/09/2020
+lucro_controladores_9m20,9914000000,BRL,ITAU_3T20,9M20
+lucro_controladores_9m19,18439000000,BRL,ITAU_3T20,9M19
+lambda_brasil,1.0,adimensional,PREMISSA,escolha metodológica: exposição integral

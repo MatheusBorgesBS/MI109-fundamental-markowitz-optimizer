@@ -1,0 +1,139 @@
+{
+  "consulta_utc": "2026-11-28T23:52:28+00:00",
+  "data_decisao": "2020-12-30",
+  "escopo": "Etapa 2(a), DDM de ITUB4; datas de coleta atuais não são datas de disponibilidade histórica.",
+  "fontes": [
+    {
+      "id": "BETA",
+      "arquivo_local": "dados/betaemerg19 (1).xls",
+      "titulo": "Damodaran — betas setoriais de mercados emergentes",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/Betas.html",
+      "localizacao_dos_dados": "Industry Averages: B1 = 05/01/2020; G3 = Emerging Markets; A17 = Bank (Money Center); B17 = 449; C10 = Beta; C17 = 0.658743811991678. F17 é beta desalavancado e não foi usado.",
+      "periodo_referencia": "Base janeiro de 2020, dados de 2019",
+      "consulta_utc": "2026-11-28T23:52:28+00:00",
+      "sha256": "af3f209c31f2f711dff137a812f840e90aaa5abddf9b6ff901f0eb93328d06b0",
+      "observacao": "Arquivo histórico fornecido pelo usuário; URL é a página de referência da série, não um comprovante do download original. O arquivo original foi preservado."
+    },
+    {
+      "id": "ERP",
+      "arquivo_local": "dados/fontes_ddm_itub4/damodaran_erp_mensal.xlsx",
+      "titulo": "Damodaran — histórico mensal do prêmio implícito",
+      "url": "https://pages.stern.nyu.edu/~adamodar/pc/implprem/ERPbymonth.xlsx",
+      "localizacao_dos_dados": "Historical ERP: A149 = 01/12/2020; J1 = ERP (T12m); J149 = 0.0449. I149 (sustainable payout) e O149 (Covid Adjusted) não utilizados.",
+      "periodo_referencia": "01/12/2020, início do mês",
+      "consulta_utc": "2026-11-28T23:52:28+00:00",
+      "sha256": "dbada71c8bcd309c8199c49540d17c9d943cf238e29a7effb7aef508829b6288",
+      "observacao": "Compilação histórica baixada na data de consulta, contendo também observações posteriores. Somente a observação de 01/12/2020 foi utilizada; não é uma cópia arquivada do arquivo tal como existia em 2020."
+    },
+    {
+      "id": "CRP",
+      "arquivo_local": "dados/fontes_ddm_itub4/damodaran_premios_paises_julho_2020.xlsx",
+      "titulo": "Damodaran — Country Risk Premiums, julho de 2020",
+      "url": "https://pages.stern.nyu.edu/~adamodar/pc/datasets/ctrypremJuly20.xlsx",
+      "localizacao_dos_dados": "ERPs by country: B2 = 01/07/2020; A30 = Brazil; C30 = Ba2; F7 = Country Risk Premium; F30 = 0.04414189667705352. E30 é ERP total de julho e não foi somado ao ERP de dezembro.",
+      "periodo_referencia": "01/07/2020",
+      "consulta_utc": "2026-11-28T23:52:28+00:00",
+      "sha256": "f1c5cf887b43ab6bd33327869e6e0ac024d6b26520c3fe7b10e13b93884857ed",
+      "observacao": "Prêmio-país por rating, mantido como aproximação defasada conhecida na data da decisão; não representa uma medição de 30/12/2020."
+    },
+    {
+      "id": "CRP_CONTEXTO",
+      "arquivo_local": "dados/fontes_ddm_itub4/damodaran_blog_julho_2020.html",
+      "titulo": "Damodaran — publicações de julho de 2020",
+      "url": "https://aswathdamodaran.blogspot.com/2020/07/",
+      "localizacao_dos_dados": "Discussão dos prêmios-país em julho de 2020: ERP total Brasil = 9,64%; prêmio maduro = 5,23%. Confere a ordem de grandeza do prêmio-país da planilha.",
+      "periodo_referencia": "Julho de 2020",
+      "consulta_utc": "2026-11-28T23:52:28+00:00",
+      "sha256": "1e73ec3f0761a1789ecba1d5cd09770084b34d59b6926087f5c2fb37acf7b25f",
+      "observacao": "Fonte de conferência; o cálculo usa a precisão de F30 da planilha."
+    },
+    {
+      "id": "TREASURY",
+      "arquivo_local": "dados/fontes_ddm_itub4/treasury_dezembro_2020.html",
+      "titulo": "U.S. Treasury — Daily Treasury Par Yield Curve Rates",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_value=202012&type=daily_treasury_yield_curve",
+      "localizacao_dos_dados": "Tabela de dezembro de 2020: linha Date = 12/30/2020, coluna 10 Yr = 0.93 (% a.a.).",
+      "periodo_referencia": "30/12/2020",
+      "consulta_utc": "2026-11-28T23:52:28+00:00",
+      "sha256": "f124f02493b6c98049da20701dc769a362728ed714fe1ea6264019376007bdd8",
+      "observacao": "Taxa nominal em USD; não é usada diretamente para descontar dividendos em BRL."
+    },
+    {
+      "id": "FOCUS",
+      "arquivo_local": "dados/fontes_ddm_itub4/focus_2020-12-24.pdf",
+      "titulo": "Banco Central do Brasil — Focus, Relatório de Mercado",
+      "url": "https://www.bcb.gov.br/content/focus/focus/R20201224.pdf",
+      "localizacao_dos_dados": "Página 1: Mediana — Agregado; bloco 2023, coluna Hoje: IPCA = 3,25% e PIB = 2,50%. Conferência visual, pois a codificação do texto do PDF dificulta extração.",
+      "periodo_referencia": "Expectativas de 24/12/2020 para 2023",
+      "consulta_utc": "2026-11-28T23:52:28+00:00",
+      "sha256": "78fb660db7673f9d85cb6952a3cee1fdec8ef4855b786c30f4743d4bfc685567",
+      "observacao": "Projeções disponíveis antes do corte, adotadas como proxies de longo prazo. Não são valores realizados de 2020. Metadados: criação do PDF em 24/12/2020."
+    },
+    {
+      "id": "FED",
+      "arquivo_local": "dados/fontes_ddm_itub4/fed_projecoes_2020-12-16.pdf",
+      "titulo": "Federal Reserve — Summary of Economic Projections",
+      "url": "https://www.federalreserve.gov/monetarypolicy/files/fomcprojtabl20201216.pdf",
+      "localizacao_dos_dados": "Página 2 do PDF, Table 1: PCE inflation, Median, Longer run = 2,0%.",
+      "periodo_referencia": "Divulgação em 16/12/2020",
+      "consulta_utc": "2026-11-28T23:52:28+00:00",
+      "sha256": "f8f43c5c0c6dc3080733bcf73132e551f031548c31f832fa06ead3e900c3a938",
+      "url_alternativa": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20201216.htm"
+    },
+    {
+      "id": "FED_HTML",
+      "arquivo_local": "dados/fontes_ddm_itub4/fed_projecoes_2020-12-16.html",
+      "titulo": "Federal Reserve — versão acessível das projeções",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20201216.htm",
+      "localizacao_dos_dados": "Table 1: PCE inflation, Median, Longer run = 2,0%; cabeçalho de divulgação de 16/12/2020.",
+      "periodo_referencia": "16/12/2020",
+      "consulta_utc": "2026-11-28T23:52:28+00:00",
+      "sha256": "d16eb5e79bf22b2a8fcc366f08f9d88228c085e738f2c37f13c0e168f7fc807b",
+      "url_download": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20201216.htm?source=ddm"
+    },
+    {
+      "id": "METODO",
+      "arquivo_local": "dados/fontes_ddm_itub4/damodaran_metodo_risco_pais.html",
+      "titulo": "Damodaran — Measuring Company Exposure to Country Risk: Theory and Practice",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/valquestions/CountryRisk.htm",
+      "localizacao_dos_dados": "Seção sobre incorporar risco-país ao custo de capital; CAPM de mercado maduro acrescido de exposição ao prêmio-país.",
+      "periodo_referencia": "Referência metodológica, sem uso dos exemplos numéricos históricos da página",
+      "consulta_utc": "2026-11-28T23:52:28+00:00",
+      "sha256": "26509d04a87916df88f154e24e062647d42efce6ecb9cbdc3354fc95d2df0da6"
+    },
+    {
+      "id": "ITAU_2019",
+      "arquivo_local": "dados/fontes_ddm_itub4/itau_anual_ifrs_2019.pdf",
+      "titulo": "Itaú Unibanco — Relatório Anual Integrado 2019, demonstrações consolidadas IFRS",
+      "url": "https://www.itau.com.br/download-file/v2/d/7e52c211-7192-4231-abba-b349721b6a07/1dda7c19-36b8-44f0-8e42-21c5de520a51?origin=2",
+      "localizacao_dos_dados": "Páginas do PDF: 11, PL controladores 136.925; 13, LL controladores 27.113; 92, proventos brutos atribuídos a 2019, 19.597 (inclui pagos, provisionados e destacados), líquidos 18.777; p. 92, igualdade de participação ON/PN; p. 25, aprovação em 10/02/2020. Valores agregados em R$ milhões.",
+      "periodo_referencia": "Exercício 2019",
+      "consulta_utc": "2026-11-28T23:52:28+00:00",
+      "sha256": "bfa21560a8a4bf02a5907707c7ed98f0b5f14ef94330a7860189ba354904777a",
+      "url_download": "https://api.mziq.com/mzfilemanager/v2/d/7e52c211-7192-4231-abba-b349721b6a07/1dda7c19-36b8-44f0-8e42-21c5de520a51?origin=2",
+      "observacao": "Não é o anual de 2020. Esta edição contém fatos até abril de 2020 e metadados de criação em 02/06/2020; aprovação das demonstrações em 10/02/2020. Data exata de publicação desta edição não confirmada."
+    },
+    {
+      "id": "ITAU_3T20",
+      "arquivo_local": "dados_empresas/itau/demonstrações contábeis completas em IFRS3.pdf",
+      "titulo": "Itaú Unibanco — Demonstrações Contábeis Completas IFRS, 3T20",
+      "url": "https://www.itau.com.br/relacoes-com-investidores/",
+      "localizacao_dos_dados": "P. 76: ON 4.958.290.359, PN 4.845.844.989, tesouraria PN 41.678.452; ações sem tesouraria 9.762.456.896. P. 15: PL controladores 135.825; p. 16: LL controladores 9M20 9.914 e 9M19 18.439; p. 77: proventos brutos atribuídos a 9M20 2.768 (R$ milhões). P. 11: aprovação em 03/11/2020.",
+      "periodo_referencia": "30/09/2020 e nove meses até 30/09/2020",
+      "consulta_utc": "2026-11-28T23:52:28+00:00",
+      "sha256": "1bc2036aa11dc18e9549dd7cb2382fc7b84fb71d9fe6b415cc60c6247a9fd22d",
+      "observacao": "Documento já fornecido no projeto, preservado sem duplicação. URL aponta o RI; download original não registrado."
+    },
+    {
+      "id": "B3",
+      "arquivo_local": "dados/fontes_fundamentalistas/cotahist_b3_20201230_cinco_acoes.txt",
+      "titulo": "B3 — recorte literal do COTAHIST de 2020",
+      "url": "https://bvmf.bmfbovespa.com.br/InstDados/SerHist/COTAHIST_A2020.ZIP",
+      "localizacao_dos_dados": "Linha 2 do recorte: ITUB4, 30/12/2020, mercado 010; PREULT, posições 109–121 (índices Python 108:121), dividido por 100 = R$ 31,63.",
+      "periodo_referencia": "30/12/2020",
+      "consulta_utc": "2026-11-28T23:52:28+00:00",
+      "sha256": "6bf5cd48d1bdc3941b8d70933b2c6551c4aa135b3a03831cccf1caab945015ed",
+      "observacao": "Fonte já salva no projeto. Proveniência adicional no manifesto de dados/fontes_fundamentalistas/."
+    }
+  ]
+}
