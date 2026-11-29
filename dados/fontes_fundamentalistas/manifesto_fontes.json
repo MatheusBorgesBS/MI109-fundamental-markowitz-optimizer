@@ -54,66 +54,521 @@
     },
     {
       "id": "VA",
-      "arquivo_local": "dados_empresas/Vulcabras/ITR-4T20.pdf",
+      "arquivo_local": "dados_empresas/Vulcabras/VULC3_2020_Anual_DFP.pdf",
       "sha256": "196c3ecbe33c7a49c4f805b5fe0fb553b751ccfc734c37452be795f9b84ccafc",
       "localizacao_dos_dados": "PL p. 7; lucro/receita p. 8; proventos pp. 10–12; ações p. 69",
       "periodo": "Anual 2020",
       "data_documental": "Aprovação 09/03/2021, p. 20; auditor p. 6; publicação exata não indicada",
-      "observacao": "Documento fornecido no projeto; não duplicado."
+      "observacao": "Documento fornecido no projeto; não duplicado.",
+      "empresa": "Vulcabras",
+      "ticker": "VULC3",
+      "ticker_historico": "VULC3",
+      "ano": 2020,
+      "tipo": "DFP",
+      "tipo_documental": "Demonstrações financeiras anuais individuais e consolidadas; DFP como categoria anual no nome padronizado.",
+      "data_referencia": "2020-12-31",
+      "paginas_total": 89,
+      "paginas_identificacao": [
+        1
+      ],
+      "nome_anterior": "ITR-4T20.pdf",
+      "pagina_ri": "https://vulcabrasri.com.br/informacoes-financeiras/central-de-resultados/",
+      "identificacao_conteudo": "Período conferido nas páginas de identificação do PDF; anual significa exercício completo, não somente o 4º trimestre."
     },
     {
       "id": "EA",
-      "arquivo_local": "dados_empresas/embraer/DFP 2020.pdf",
+      "arquivo_local": "dados_empresas/embraer/EMBJ3_2020_Anual_DFP.pdf",
       "sha256": "1088987a13dde77f68f2a687f83069e9ed32fbae1bb113659634efbcdff237c2",
       "localizacao_dos_dados": "PL p. 20; lucro/receitas consolidadas 2019–2020 p. 21; preço p. 49; ações p. 143",
       "periodo": "Anual 2020",
       "data_documental": "Arquivamento indicado p. 157; aprovação 18/03/2021 p. 63",
-      "observacao": "Documento fornecido no projeto; não duplicado."
+      "observacao": "Documento fornecido no projeto; não duplicado.",
+      "empresa": "Embraer",
+      "ticker": "EMBJ3",
+      "ticker_historico": "EMBR3",
+      "ano": 2020,
+      "tipo": "DFP",
+      "tipo_documental": "Formulário CVM DFP, versão 1; demonstrações individuais e consolidadas.",
+      "data_referencia": "2020-12-31",
+      "paginas_total": 172,
+      "paginas_identificacao": [
+        1
+      ],
+      "nome_anterior": "DFP 2020.pdf",
+      "pagina_ri": "https://ri.embraer.com.br/informacoes-financeiras/central-de-resultados/",
+      "identificacao_conteudo": "Período conferido nas páginas de identificação do PDF; anual significa exercício completo, não somente o 4º trimestre."
     },
     {
       "id": "IA",
-      "arquivo_local": "dados_empresas/itau/demonstrações contábeis completas em IFRS (1).pdf",
+      "arquivo_local": "dados_empresas/itau/ITUB4_2020_Anual_DF_IFRS.pdf",
       "sha256": "044eebc18bd9f6fdce7bb1511ceaa86b4e4626c4b1742f509bfa51148b2da67e",
       "localizacao_dos_dados": "PL p. 21; lucro/produto bancário p. 22; ações p. 82; proventos p. 83; LPA p. 92",
       "periodo": "Anual 2020",
       "data_documental": "Carta datada de 01/02/2021 p. 9; aprovação p. 18; publicação exata não indicada",
-      "observacao": "Documento fornecido no projeto; não duplicado."
+      "observacao": "Documento fornecido no projeto; não duplicado.",
+      "empresa": "Itaú",
+      "ticker": "ITUB4",
+      "ticker_historico": "ITUB4",
+      "ano": 2020,
+      "tipo": "DF_IFRS",
+      "tipo_documental": "Demonstrações contábeis completas em IFRS; inclui informações consolidadas e seções de análise.",
+      "data_referencia": "2020-12-31",
+      "paginas_total": 149,
+      "paginas_identificacao": [
+        1,
+        21,
+        22
+      ],
+      "nome_anterior": "demonstrações contábeis completas em IFRS (1).pdf",
+      "pagina_ri": "https://www.itau.com.br/relacoes-com-investidores/resultados-e-relatorios/central-de-resultados/",
+      "identificacao_conteudo": "Período conferido nas páginas de identificação do PDF; anual significa exercício completo, não somente o 4º trimestre."
     },
     {
       "id": "PA",
-      "arquivo_local": "dados_empresas/petrobras/Demonstrações Financeiras 4T20.pdf",
+      "arquivo_local": "dados_empresas/petrobras/PETR4_2020_Anual_DFP.pdf",
       "sha256": "b0dfff46fdc3107020a0d3840bb6940e8ffa0d83dabe5102ca86191e0be25cfd",
       "localizacao_dos_dados": "PL p. 3; lucro/receita p. 4; ações pp. 100–101; proventos pp. 102–103",
       "periodo": "Anual 2020",
       "data_documental": "Autorização de divulgação 24/02/2021 p. 14; publicação exata não indicada",
-      "observacao": "Documento fornecido no projeto; não duplicado."
+      "observacao": "Documento fornecido no projeto; não duplicado.",
+      "empresa": "Petrobras",
+      "ticker": "PETR4",
+      "ticker_historico": "PETR4",
+      "ano": 2020,
+      "tipo": "DFP",
+      "tipo_documental": "Demonstrações financeiras anuais individuais e consolidadas; DFP como categoria anual no nome padronizado.",
+      "data_referencia": "2020-12-31",
+      "paginas_total": 151,
+      "paginas_identificacao": [
+        1
+      ],
+      "nome_anterior": "Demonstrações Financeiras 4T20.pdf",
+      "pagina_ri": "https://www.investidorpetrobras.com.br/resultados-e-comunicados/central-de-resultados/",
+      "identificacao_conteudo": "Período conferido nas páginas de identificação do PDF; anual significa exercício completo, não somente o 4º trimestre."
     },
     {
       "id": "SA",
-      "arquivo_local": "dados_empresas/suzano/2020-12-DFP2020-PT_BOVESPA_09.02.2021_V8_FINAL_DF-RA-Release.pdf",
+      "arquivo_local": "dados_empresas/suzano/SUZB3_2020_Anual_DFP.pdf",
       "sha256": "39d4cc28f9f4881bcd47ced9b018daf0efbbd90bec18b61e2d46833c5691ae88",
       "localizacao_dos_dados": "PL p. 4; lucro/receita p. 5; preço/ações/dividendos p. 113; tesouraria p. 115",
       "periodo": "Anual 2020",
       "data_documental": "Release p. 151; pareceres pp. 132–138",
-      "observacao": "Documento fornecido no projeto; não duplicado."
+      "observacao": "Documento fornecido no projeto; não duplicado.",
+      "empresa": "Suzano",
+      "ticker": "SUZB3",
+      "ticker_historico": "SUZB3",
+      "ano": 2020,
+      "tipo": "DFP",
+      "tipo_documental": "Demonstrações financeiras anuais individuais e consolidadas; DFP como categoria anual no nome padronizado. Inclui release de resultados ao final.",
+      "data_referencia": "2020-12-31",
+      "paginas_total": 189,
+      "paginas_identificacao": [
+        1
+      ],
+      "nome_anterior": "2020-12-DFP2020-PT_BOVESPA_09.02.2021_V8_FINAL_DF-RA-Release.pdf",
+      "pagina_ri": "https://ri.suzano.com.br/Portuguese/Informacoes-Financeiras/Central-de-Resultados/default.aspx",
+      "url": "https://s201.q4cdn.com/761980458/files/doc_financials/2020/q4/2020-12-DFP2020-PT_BOVESPA_09.02.2021_V8_FINAL_DF-RA-Release.pdf",
+      "validacao_url": {
+        "http_status": 200,
+        "sha256_igual_ao_local": true
+      },
+      "identificacao_conteudo": "Período conferido nas páginas de identificação do PDF; anual significa exercício completo, não somente o 4º trimestre."
     },
     {
       "id": "V1",
-      "arquivo_local": "dados_empresas/Vulcabras/b94f8e24-4688-462c-be3f-56aa0322f596_itr vulcabras azaleia - sem rad assinada.pdf",
+      "arquivo_local": "dados_empresas/Vulcabras/VULC3_2020_1T_ITR.pdf",
       "sha256": "62f4bc8c006030a1f5c4224e3dea8122c36c701f3e51082d618b471b3e387fbe",
       "localizacao_dos_dados": "BP p. 5; DRE p. 6; CAGR projetado p. 37",
       "periodo": "1T20",
       "data_documental": "Aprovação 08/06/2020 p. 16; auditor p. 4; publicação exata não indicada",
-      "observacao": "Documento fornecido no projeto; não duplicado."
+      "observacao": "Documento fornecido no projeto; não duplicado.",
+      "empresa": "Vulcabras",
+      "ticker": "VULC3",
+      "ticker_historico": "VULC3",
+      "ano": 2020,
+      "tipo": "ITR",
+      "tipo_documental": "Informações financeiras trimestrais (ITR), individuais e consolidadas.",
+      "data_referencia": "2020-03-31",
+      "paginas_total": 63,
+      "paginas_identificacao": [
+        1
+      ],
+      "nome_anterior": "b94f8e24-4688-462c-be3f-56aa0322f596_itr vulcabras azaleia - sem rad assinada.pdf",
+      "pagina_ri": "https://vulcabrasri.com.br/informacoes-financeiras/central-de-resultados/",
+      "identificacao_conteudo": "Período conferido nas páginas de identificação do PDF; anual significa exercício completo, não somente o 4º trimestre."
     },
     {
       "id": "V3",
-      "arquivo_local": "dados_empresas/Vulcabras/ITR-3T20.pdf",
+      "arquivo_local": "dados_empresas/Vulcabras/VULC3_2020_3T_ITR.pdf",
       "sha256": "c760499463fece4aeb8dd3a4569b18aa237e7de3e9cc86fbdf5b8e675589162d",
       "localizacao_dos_dados": "Ações p. 84; DRE 9M/3T p. 43; BP p. 42",
       "periodo": "3T20",
       "data_documental": "Divulgação: release p. 4; aprovação p. 54",
-      "observacao": "Documento fornecido no projeto; não duplicado."
+      "observacao": "Documento fornecido no projeto; não duplicado.",
+      "empresa": "Vulcabras",
+      "ticker": "VULC3",
+      "ticker_historico": "VULC3",
+      "ano": 2020,
+      "tipo": "ITR",
+      "tipo_documental": "Informações financeiras trimestrais (ITR), individuais e consolidadas.",
+      "data_referencia": "2020-09-30",
+      "paginas_total": 102,
+      "paginas_identificacao": [
+        1
+      ],
+      "nome_anterior": "ITR-3T20.pdf",
+      "pagina_ri": "https://vulcabrasri.com.br/informacoes-financeiras/central-de-resultados/",
+      "identificacao_conteudo": "Período conferido nas páginas de identificação do PDF; anual significa exercício completo, não somente o 4º trimestre."
+    },
+    {
+      "id": "V2019",
+      "arquivo_local": "dados_empresas/Vulcabras/VULC3_2019_Anual_DFP.pdf",
+      "sha256": "d4242aa5640a8bb8ef4c1665b8cb10b6bd35c3dac4c01597156a43dad76187c7",
+      "periodo": "2019 Anual",
+      "observacao": "Documento fornecido no repositório; cadastrado para rastreabilidade, sem alterar as entradas dos cálculos.",
+      "empresa": "Vulcabras",
+      "ticker": "VULC3",
+      "ticker_historico": "VULC3",
+      "ano": 2019,
+      "tipo": "DFP",
+      "tipo_documental": "Demonstrações financeiras anuais individuais e consolidadas; DFP como categoria anual no nome padronizado.",
+      "data_referencia": "2019-12-31",
+      "paginas_total": 78,
+      "paginas_identificacao": [
+        1
+      ],
+      "nome_anterior": "e466c504-b5db-4660-9299-f3f33ade05e2_DFP Vulcabras Azaleia S A 31 12 2019 - sem RAD.pdf",
+      "pagina_ri": "https://vulcabrasri.com.br/informacoes-financeiras/central-de-resultados/",
+      "localizacao_dos_dados": "BP/PL p. 7; DRE/lucro e receita p. 8; autorização p. 17",
+      "data_documental": "Autorização em 02/03/2020, p. 17; divulgação em 02/03/2020.",
+      "publicacao": "2020-03-02",
+      "unidades": "milhares de BRL",
+      "url_comprovacao_publicacao": "https://s3.amazonaws.com/mz-filemanager/2a4ff98c-d670-4434-962c-10e11bafd659/35ba77f8-a0b4-407a-acf4-6b468a5d53ae_Release_PT_4T19%20_2019_Capa%20final.pdf",
+      "uso": "Acervo de consulta. Não substitui as demonstrações anuais de 2020 usadas na análise retrospectiva atual.",
+      "url": "https://s3.amazonaws.com/mz-filemanager/2a4ff98c-d670-4434-962c-10e11bafd659/e466c504-b5db-4660-9299-f3f33ade05e2_DFP%20Vulcabras%20Azaleia%20S%20A%2031%2012%202019%20-%20sem%20RAD.pdf",
+      "validacao_url": {
+        "http_status": 200,
+        "sha256_igual_ao_local": true
+      },
+      "identificacao_conteudo": "Período conferido nas páginas de identificação do PDF; anual significa exercício completo, não somente o 4º trimestre."
+    },
+    {
+      "id": "E2019",
+      "arquivo_local": "dados_empresas/embraer/EMBJ3_2019_Anual_DFP.pdf",
+      "sha256": "22e7d6c7e3484344bbbd20148351dc3448b7c1e1ddedc5c1f3167a39dc4926d9",
+      "periodo": "2019 Anual",
+      "observacao": "Documento fornecido no repositório; cadastrado para rastreabilidade, sem alterar as entradas dos cálculos.",
+      "empresa": "Embraer",
+      "ticker": "EMBJ3",
+      "ticker_historico": "EMBR3",
+      "ano": 2019,
+      "tipo": "DFP",
+      "tipo_documental": "Formulário CVM DFP, versão 1; demonstrações individuais e consolidadas.",
+      "data_referencia": "2019-12-31",
+      "paginas_total": 167,
+      "paginas_identificacao": [
+        1
+      ],
+      "nome_anterior": "DFP 2019.pdf",
+      "pagina_ri": "https://ri.embraer.com.br/informacoes-financeiras/central-de-resultados/",
+      "localizacao_dos_dados": "BP/PL p. 20; DRE/lucro p. 21; autorização p. 60",
+      "data_documental": "Aprovação em 25/03/2020, p. 60; divulgação em 26/03/2020.",
+      "publicacao": "2020-03-26",
+      "unidades": "milhares de BRL",
+      "url_comprovacao_publicacao": "https://www.sec.gov/Archives/edgar/data/1355444/000119312520157452/R8.htm",
+      "uso": "Acervo de consulta. Não substitui as demonstrações anuais de 2020 usadas na análise retrospectiva atual.",
+      "url": null,
+      "observacao_url": "Link direto da edição local não confirmado nesta consulta; preservada a página oficial de RI e a comprovação de divulgação. Nenhuma URL presumida foi cadastrada como verificada. A central de RI retornou HTTP 403 nesta consulta.",
+      "identificacao_conteudo": "Período conferido nas páginas de identificação do PDF; anual significa exercício completo, não somente o 4º trimestre."
+    },
+    {
+      "id": "E3",
+      "arquivo_local": "dados_empresas/embraer/EMBJ3_2020_3T_ITR.pdf",
+      "sha256": "ad9c3743d350fe63dd45fdb292f24dd5e283ed533c7c9fba37042a0d71549c83",
+      "periodo": "2020 3T",
+      "observacao": "Documento fornecido no repositório; cadastrado para rastreabilidade, sem alterar as entradas dos cálculos.",
+      "empresa": "Embraer",
+      "ticker": "EMBJ3",
+      "ticker_historico": "EMBR3",
+      "ano": 2020,
+      "tipo": "ITR",
+      "tipo_documental": "Formulário CVM ITR, versão 1; demonstrações individuais e consolidadas.",
+      "data_referencia": "2020-09-30",
+      "paginas_total": 122,
+      "paginas_identificacao": [
+        1
+      ],
+      "nome_anterior": "Demonstrações Financeiras (ITR) (1).pdf",
+      "pagina_ri": "https://ri.embraer.com.br/informacoes-financeiras/central-de-resultados/",
+      "localizacao_dos_dados": "BP/PL p. 17; DRE 9M/3T p. 18; ações p. 104",
+      "publicacao": "2020-11-10",
+      "unidades": "milhares de R$",
+      "identificacao_conteudo": "Período conferido nas páginas de identificação do PDF; anual significa exercício completo, não somente o 4º trimestre."
+    },
+    {
+      "id": "E1",
+      "arquivo_local": "dados_empresas/embraer/EMBJ3_2020_1T_ITR.pdf",
+      "sha256": "df927bc3fa79212f91b476b758dcbeabb016f1e9b84a937bd6931d7ff36f2423",
+      "periodo": "2020 1T",
+      "observacao": "Documento fornecido no repositório; cadastrado para rastreabilidade, sem alterar as entradas dos cálculos.",
+      "empresa": "Embraer",
+      "ticker": "EMBJ3",
+      "ticker_historico": "EMBR3",
+      "ano": 2020,
+      "tipo": "ITR",
+      "tipo_documental": "Formulário CVM ITR, versão 1; demonstrações individuais e consolidadas.",
+      "data_referencia": "2020-03-31",
+      "paginas_total": 116,
+      "paginas_identificacao": [
+        1
+      ],
+      "nome_anterior": "Demonstrações Financeiras (ITR).pdf",
+      "pagina_ri": "https://ri.embraer.com.br/informacoes-financeiras/central-de-resultados/",
+      "identificacao_conteudo": "Período conferido nas páginas de identificação do PDF; anual significa exercício completo, não somente o 4º trimestre."
+    },
+    {
+      "id": "I1",
+      "arquivo_local": "dados_empresas/itau/ITUB4_2020_1T_DF_IFRS.pdf",
+      "sha256": "bf87a5a23ca25eaa221f1887f2247dcdc19e85f02ba9de6ae8733e9a9e36ec94",
+      "periodo": "2020 1T",
+      "observacao": "Documento fornecido no repositório; cadastrado para rastreabilidade, sem alterar as entradas dos cálculos.",
+      "empresa": "Itaú",
+      "ticker": "ITUB4",
+      "ticker_historico": "ITUB4",
+      "ano": 2020,
+      "tipo": "DF_IFRS",
+      "tipo_documental": "Demonstrações contábeis completas em IFRS; inclui informações consolidadas e seções de análise.",
+      "data_referencia": "2020-03-31",
+      "paginas_total": 141,
+      "paginas_identificacao": [
+        1,
+        16
+      ],
+      "nome_anterior": "demonstrações contábeis completas em IFRS.pdf",
+      "pagina_ri": "https://www.itau.com.br/relacoes-com-investidores/resultados-e-relatorios/central-de-resultados/",
+      "identificacao_conteudo": "Período conferido nas páginas de identificação do PDF; anual significa exercício completo, não somente o 4º trimestre."
+    },
+    {
+      "id": "I2019",
+      "arquivo_local": "dados_empresas/itau/ITUB4_2019_Anual_DF_IFRS.pdf",
+      "sha256": "a43e03f5bddca812f6e7f74a38af9ca05e29736ee9a4229089c89470697b1d6c",
+      "periodo": "2019 Anual",
+      "observacao": "Documento fornecido no repositório; cadastrado para rastreabilidade, sem alterar as entradas dos cálculos.",
+      "empresa": "Itaú",
+      "ticker": "ITUB4",
+      "ticker_historico": "ITUB4",
+      "ano": 2019,
+      "tipo": "DF_IFRS",
+      "tipo_documental": "Demonstrações contábeis completas em IFRS; inclui informações consolidadas e seções de análise.",
+      "data_referencia": "2019-12-31",
+      "paginas_total": 154,
+      "paginas_identificacao": [
+        1,
+        27,
+        28
+      ],
+      "nome_anterior": "demonstrações contábeis completas em IFRS2019.pdf",
+      "pagina_ri": "https://www.itau.com.br/relacoes-com-investidores/resultados-e-relatorios/central-de-resultados/",
+      "localizacao_dos_dados": "BP/PL p. 27; DRE/lucro p. 28; autorização p. 24",
+      "data_documental": "Aprovação em 10/02/2020, p. 24; divulgação em 10/02/2020.",
+      "publicacao": "2020-02-10",
+      "unidades": "milhões de BRL",
+      "url_comprovacao_publicacao": "https://www.prnewswire.com/news-releases/announcement-to-the-market---disclosure-of-results-for-the-fourth-quarter-and-from-january-to-december-of-2019-according-to-international-financial-reporting-standards--ifrs-301002345.html",
+      "uso": "Acervo de consulta. Não substitui as demonstrações anuais de 2020 usadas na análise retrospectiva atual.",
+      "url": "https://api.mziq.com/mzfilemanager/v2/d/42787847-4cf6-4461-94a5-40ed237dca33/a7dc7c97-f592-46b5-aa88-b7851b7417df?origin=2",
+      "identificacao_conteudo": "Período conferido nas páginas de identificação do PDF; anual significa exercício completo, não somente o 4º trimestre.",
+      "validacao_url": {
+        "http_status": 200,
+        "sha256_igual_ao_local": true
+      },
+      "pagina_ri_alternativa": "https://migr-itau.mz-customers.com/relacoes-com-investidores/resultados-e-relatorios/central-de-resultados/"
+    },
+    {
+      "id": "I3",
+      "arquivo_local": "dados_empresas/itau/ITUB4_2020_3T_DF_IFRS.pdf",
+      "sha256": "1bc2036aa11dc18e9549dd7cb2382fc7b84fb71d9fe6b415cc60c6247a9fd22d",
+      "periodo": "2020 3T",
+      "observacao": "Documento fornecido no repositório; cadastrado para rastreabilidade, sem alterar as entradas dos cálculos.",
+      "empresa": "Itaú",
+      "ticker": "ITUB4",
+      "ticker_historico": "ITUB4",
+      "ano": 2020,
+      "tipo": "DF_IFRS",
+      "tipo_documental": "Demonstrações contábeis completas em IFRS; inclui informações consolidadas e seções de análise.",
+      "data_referencia": "2020-09-30",
+      "paginas_total": 144,
+      "paginas_identificacao": [
+        1,
+        15,
+        16
+      ],
+      "nome_anterior": "demonstrações contábeis completas em IFRS3.pdf",
+      "pagina_ri": "https://www.itau.com.br/relacoes-com-investidores/resultados-e-relatorios/central-de-resultados/",
+      "localizacao_dos_dados": "BP/PL p. 15; DRE 9M/3T p. 16; ações p. 76",
+      "publicacao": "2020-11-03",
+      "unidades": "milhões de R$",
+      "identificacao_conteudo": "Período conferido nas páginas de identificação do PDF; anual significa exercício completo, não somente o 4º trimestre."
+    },
+    {
+      "id": "P1",
+      "arquivo_local": "dados_empresas/petrobras/PETR4_2020_1T_ITR.pdf",
+      "sha256": "6ab03d70e9035fab98629d3858954a97d4ad9d578f7b762770aa6426501dfed4",
+      "periodo": "2020 1T",
+      "observacao": "Documento fornecido no repositório; cadastrado para rastreabilidade, sem alterar as entradas dos cálculos.",
+      "empresa": "Petrobras",
+      "ticker": "PETR4",
+      "ticker_historico": "PETR4",
+      "ano": 2020,
+      "tipo": "ITR",
+      "tipo_documental": "Informações financeiras trimestrais (ITR), individuais e consolidadas.",
+      "data_referencia": "2020-03-31",
+      "paginas_total": 67,
+      "paginas_identificacao": [
+        1
+      ],
+      "nome_anterior": "38cd6b6b-ca7b-41d7-82b6-9e411c3e1780_DFP - Reais - Port_1T2020.pdf",
+      "pagina_ri": "https://www.investidorpetrobras.com.br/resultados-e-comunicados/central-de-resultados/",
+      "identificacao_conteudo": "Período conferido nas páginas de identificação do PDF; anual significa exercício completo, não somente o 4º trimestre."
+    },
+    {
+      "id": "P3",
+      "arquivo_local": "dados_empresas/petrobras/PETR4_2020_3T_ITR.pdf",
+      "sha256": "a96f56211bdcabbd48741bb05c78072187a7476ada5247d3a631874f810ecd25",
+      "periodo": "2020 3T",
+      "observacao": "Documento fornecido no repositório; cadastrado para rastreabilidade, sem alterar as entradas dos cálculos.",
+      "empresa": "Petrobras",
+      "ticker": "PETR4",
+      "ticker_historico": "PETR4",
+      "ano": 2020,
+      "tipo": "ITR",
+      "tipo_documental": "Informações financeiras trimestrais (ITR), individuais e consolidadas.",
+      "data_referencia": "2020-09-30",
+      "paginas_total": 79,
+      "paginas_identificacao": [
+        1
+      ],
+      "nome_anterior": "Demonstrações Financeiras 3Q20.pdf",
+      "pagina_ri": "https://www.investidorpetrobras.com.br/resultados-e-comunicados/central-de-resultados/",
+      "localizacao_dos_dados": "BP/PL p. 12; DRE 9M/3T p. 13; ações p. 63",
+      "publicacao": "2020-10-29",
+      "unidades": "milhares de R$ nas DFs; milhões de R$ nas notas",
+      "identificacao_conteudo": "Período conferido nas páginas de identificação do PDF; anual significa exercício completo, não somente o 4º trimestre."
+    },
+    {
+      "id": "P2019",
+      "arquivo_local": "dados_empresas/petrobras/PETR4_2019_Anual_DFP.pdf",
+      "sha256": "e777664dafa2dccfabf12dc7fe2279431cae0d37d0a5969d77350c6445d17950",
+      "periodo": "2019 Anual",
+      "observacao": "Documento fornecido no repositório; cadastrado para rastreabilidade, sem alterar as entradas dos cálculos.",
+      "empresa": "Petrobras",
+      "ticker": "PETR4",
+      "ticker_historico": "PETR4",
+      "ano": 2019,
+      "tipo": "DFP",
+      "tipo_documental": "Demonstrações financeiras anuais individuais e consolidadas; DFP como categoria anual no nome padronizado.",
+      "data_referencia": "2019-12-31",
+      "paginas_total": 164,
+      "paginas_identificacao": [
+        2,
+        3,
+        4
+      ],
+      "nome_anterior": "demonstracoes_financeiras_em_r$_4t19.pdf",
+      "pagina_ri": "https://www.investidorpetrobras.com.br/resultados-e-comunicados/central-de-resultados/",
+      "localizacao_dos_dados": "BP/PL p. 3; DRE/lucro p. 4; autorização p. 13",
+      "data_documental": "Autorização em 19/02/2020, p. 13; disponibilidade pública em 20/02/2020.",
+      "publicacao": "2020-02-20",
+      "unidades": "milhões de BRL",
+      "url_comprovacao_publicacao": "https://www.sec.gov/Archives/edgar/data/1119639/000156459020005661/pbr-6k_20200220.htm",
+      "uso": "Acervo de consulta. Não substitui as demonstrações anuais de 2020 usadas na análise retrospectiva atual.",
+      "url": "https://api.mziq.com/mzfilemanager/d/25fdf098-34f5-4608-b7fa-17d60b2de47d/cdb4dd1a-cf74-4f01-8b42-b6c865136f5a?origin=2",
+      "identificacao_conteudo": "Período conferido nas páginas de identificação do PDF; anual significa exercício completo, não somente o 4º trimestre.",
+      "validacao_url": {
+        "http_status": 200,
+        "sha256_igual_ao_local": true
+      }
+    },
+    {
+      "id": "S2019",
+      "arquivo_local": "dados_empresas/suzano/SUZB3_2019_Anual_DFP.pdf",
+      "sha256": "1066ef36cd7f81595bfa45f942a12e3fc48d2d11039eddfc1cd2721ee19c352d",
+      "periodo": "2019 Anual",
+      "observacao": "Documento fornecido no repositório; cadastrado para rastreabilidade, sem alterar as entradas dos cálculos.",
+      "empresa": "Suzano",
+      "ticker": "SUZB3",
+      "ticker_historico": "SUZB3",
+      "ano": 2019,
+      "tipo": "DFP",
+      "tipo_documental": "Demonstrações financeiras anuais individuais e consolidadas; DFP como categoria anual no nome padronizado. Inclui release de resultados ao final.",
+      "data_referencia": "2019-12-31",
+      "paginas_total": 181,
+      "paginas_identificacao": [
+        1
+      ],
+      "nome_anterior": "13986_736756..pdf",
+      "pagina_ri": "https://ri.suzano.com.br/Portuguese/Informacoes-Financeiras/Central-de-Resultados/default.aspx",
+      "localizacao_dos_dados": "BP/PL p. 12; DRE/lucro p. 13; auditor p. 10; release p. 145",
+      "data_documental": "Divulgação em 12/02/2020; auditor p. 10, parecer p. 127 e release p. 145. A data 12/02/2019 na p. 18 é um aparente erro material do documento.",
+      "publicacao": "2020-02-12",
+      "unidades": "milhares de BRL",
+      "url_comprovacao_publicacao": "https://s201.q4cdn.com/761980458/files/doc_financials/2019/q4/Release-de-Resultados_4T19_ENG_vFinal_SEC.pdf",
+      "uso": "Acervo de consulta. Não substitui as demonstrações anuais de 2020 usadas na análise retrospectiva atual.",
+      "url": "https://s201.q4cdn.com/761980458/files/doc_financials/2019/q4/13986_736756..pdf",
+      "validacao_url": {
+        "http_status": 200,
+        "sha256_igual_ao_local": true
+      },
+      "identificacao_conteudo": "Período conferido nas páginas de identificação do PDF; anual significa exercício completo, não somente o 4º trimestre."
+    },
+    {
+      "id": "S1",
+      "arquivo_local": "dados_empresas/suzano/SUZB3_2020_1T_ITR.pdf",
+      "sha256": "0e9bef40ada313eda3a8fdf171d88515ee695a95c6f215a5558ec635a2ee179a",
+      "periodo": "2020 1T",
+      "observacao": "Documento fornecido no repositório; cadastrado para rastreabilidade, sem alterar as entradas dos cálculos.",
+      "empresa": "Suzano",
+      "ticker": "SUZB3",
+      "ticker_historico": "SUZB3",
+      "ano": 2020,
+      "tipo": "ITR",
+      "tipo_documental": "Informações financeiras trimestrais (ITR), individuais e consolidadas. Inclui release de resultados ao final.",
+      "data_referencia": "2020-03-31",
+      "paginas_total": 121,
+      "paginas_identificacao": [
+        1
+      ],
+      "nome_anterior": "2020-03-ITR-PT_BOVESPA-05.05.2020_V7_VLIMPA-Release.pdf",
+      "pagina_ri": "https://ri.suzano.com.br/Portuguese/Informacoes-Financeiras/Central-de-Resultados/default.aspx",
+      "identificacao_conteudo": "Período conferido nas páginas de identificação do PDF; anual significa exercício completo, não somente o 4º trimestre."
+    },
+    {
+      "id": "S3",
+      "arquivo_local": "dados_empresas/suzano/SUZB3_2020_3T_ITR.pdf",
+      "sha256": "539ded418e28c2df182f61b38b3ecabc416362322ae4fc1cfc44dc22f7c9767e",
+      "periodo": "2020 3T",
+      "observacao": "Documento fornecido no repositório; cadastrado para rastreabilidade, sem alterar as entradas dos cálculos.",
+      "empresa": "Suzano",
+      "ticker": "SUZB3",
+      "ticker_historico": "SUZB3",
+      "ano": 2020,
+      "tipo": "ITR",
+      "tipo_documental": "Informações financeiras trimestrais (ITR), individuais e consolidadas. Inclui release de resultados ao final.",
+      "data_referencia": "2020-09-30",
+      "paginas_total": 124,
+      "paginas_identificacao": [
+        1
+      ],
+      "nome_anterior": "2020-3ITR-PT-Suzano-S.A._Versão-Publicacao-Release_CVM.pdf",
+      "pagina_ri": "https://ri.suzano.com.br/Portuguese/Informacoes-Financeiras/Central-de-Resultados/default.aspx",
+      "localizacao_dos_dados": "BP/PL p. 4; DRE 9M/3T p. 5; ações p. 77",
+      "publicacao": "2020-10-29",
+      "unidades": "milhares de R$",
+      "url": "https://s201.q4cdn.com/761980458/files/doc_financials/2020/q3/2020-3ITR-PT-Suzano-S.A._Vers%C3%A3o-Publicacao-Release_CVM.pdf",
+      "validacao_url": {
+        "http_status": 200,
+        "sha256_igual_ao_local": true
+      },
+      "identificacao_conteudo": "Período conferido nas páginas de identificação do PDF; anual significa exercício completo, não somente o 4º trimestre."
     }
   ],
   "paginas_pdf": "Páginas contadas a partir da capa como página 1; a numeração impressa é identificada quando diferente.",
@@ -133,5 +588,401 @@
       "SA"
     ],
     "relacao_com_simulacao": "Indicadores retrospectivos; não são apresentados como informações disponíveis na decisão de 30/12/2020 e não determinam os pesos das carteiras."
+  },
+  "padronizacao_documentos": {
+    "criterio": "TICKER_ANO_PERIODO_TIPO.pdf; pastas das empresas preservadas. DFP designa a categoria anual, DF_IFRS identifica a edição IFRS completa do Itaú. EMBJ3 segue o ticker usado no projeto; EMBR3 é o ticker histórico.",
+    "inventario": [
+      {
+        "id": "V3",
+        "empresa": "Vulcabras",
+        "ticker": "VULC3",
+        "ticker_historico": "VULC3",
+        "ano": 2020,
+        "periodo": "3T",
+        "tipo": "ITR",
+        "tipo_documental": "Informações financeiras trimestrais (ITR), individuais e consolidadas.",
+        "data_referencia": "2020-09-30",
+        "arquivo_anterior": "dados_empresas/Vulcabras/ITR-3T20.pdf",
+        "arquivo_local": "dados_empresas/Vulcabras/VULC3_2020_3T_ITR.pdf",
+        "sha256": "c760499463fece4aeb8dd3a4569b18aa237e7de3e9cc86fbdf5b8e675589162d",
+        "paginas_total": 102,
+        "paginas_identificacao": [
+          1
+        ]
+      },
+      {
+        "id": "VA",
+        "empresa": "Vulcabras",
+        "ticker": "VULC3",
+        "ticker_historico": "VULC3",
+        "ano": 2020,
+        "periodo": "Anual",
+        "tipo": "DFP",
+        "tipo_documental": "Demonstrações financeiras anuais individuais e consolidadas; DFP como categoria anual no nome padronizado.",
+        "data_referencia": "2020-12-31",
+        "arquivo_anterior": "dados_empresas/Vulcabras/ITR-4T20.pdf",
+        "arquivo_local": "dados_empresas/Vulcabras/VULC3_2020_Anual_DFP.pdf",
+        "sha256": "196c3ecbe33c7a49c4f805b5fe0fb553b751ccfc734c37452be795f9b84ccafc",
+        "paginas_total": 89,
+        "paginas_identificacao": [
+          1
+        ]
+      },
+      {
+        "id": "V1",
+        "empresa": "Vulcabras",
+        "ticker": "VULC3",
+        "ticker_historico": "VULC3",
+        "ano": 2020,
+        "periodo": "1T",
+        "tipo": "ITR",
+        "tipo_documental": "Informações financeiras trimestrais (ITR), individuais e consolidadas.",
+        "data_referencia": "2020-03-31",
+        "arquivo_anterior": "dados_empresas/Vulcabras/b94f8e24-4688-462c-be3f-56aa0322f596_itr vulcabras azaleia - sem rad assinada.pdf",
+        "arquivo_local": "dados_empresas/Vulcabras/VULC3_2020_1T_ITR.pdf",
+        "sha256": "62f4bc8c006030a1f5c4224e3dea8122c36c701f3e51082d618b471b3e387fbe",
+        "paginas_total": 63,
+        "paginas_identificacao": [
+          1
+        ]
+      },
+      {
+        "id": "V2019",
+        "empresa": "Vulcabras",
+        "ticker": "VULC3",
+        "ticker_historico": "VULC3",
+        "ano": 2019,
+        "periodo": "Anual",
+        "tipo": "DFP",
+        "tipo_documental": "Demonstrações financeiras anuais individuais e consolidadas; DFP como categoria anual no nome padronizado.",
+        "data_referencia": "2019-12-31",
+        "arquivo_anterior": "dados_empresas/Vulcabras/e466c504-b5db-4660-9299-f3f33ade05e2_DFP Vulcabras Azaleia S A 31 12 2019 - sem RAD.pdf",
+        "arquivo_local": "dados_empresas/Vulcabras/VULC3_2019_Anual_DFP.pdf",
+        "sha256": "d4242aa5640a8bb8ef4c1665b8cb10b6bd35c3dac4c01597156a43dad76187c7",
+        "paginas_total": 78,
+        "paginas_identificacao": [
+          1
+        ]
+      },
+      {
+        "id": "E2019",
+        "empresa": "Embraer",
+        "ticker": "EMBJ3",
+        "ticker_historico": "EMBR3",
+        "ano": 2019,
+        "periodo": "Anual",
+        "tipo": "DFP",
+        "tipo_documental": "Formulário CVM DFP, versão 1; demonstrações individuais e consolidadas.",
+        "data_referencia": "2019-12-31",
+        "arquivo_anterior": "dados_empresas/embraer/DFP 2019.pdf",
+        "arquivo_local": "dados_empresas/embraer/EMBJ3_2019_Anual_DFP.pdf",
+        "sha256": "22e7d6c7e3484344bbbd20148351dc3448b7c1e1ddedc5c1f3167a39dc4926d9",
+        "paginas_total": 167,
+        "paginas_identificacao": [
+          1
+        ]
+      },
+      {
+        "id": "EA",
+        "empresa": "Embraer",
+        "ticker": "EMBJ3",
+        "ticker_historico": "EMBR3",
+        "ano": 2020,
+        "periodo": "Anual",
+        "tipo": "DFP",
+        "tipo_documental": "Formulário CVM DFP, versão 1; demonstrações individuais e consolidadas.",
+        "data_referencia": "2020-12-31",
+        "arquivo_anterior": "dados_empresas/embraer/DFP 2020.pdf",
+        "arquivo_local": "dados_empresas/embraer/EMBJ3_2020_Anual_DFP.pdf",
+        "sha256": "1088987a13dde77f68f2a687f83069e9ed32fbae1bb113659634efbcdff237c2",
+        "paginas_total": 172,
+        "paginas_identificacao": [
+          1
+        ]
+      },
+      {
+        "id": "E3",
+        "empresa": "Embraer",
+        "ticker": "EMBJ3",
+        "ticker_historico": "EMBR3",
+        "ano": 2020,
+        "periodo": "3T",
+        "tipo": "ITR",
+        "tipo_documental": "Formulário CVM ITR, versão 1; demonstrações individuais e consolidadas.",
+        "data_referencia": "2020-09-30",
+        "arquivo_anterior": "dados_empresas/embraer/Demonstrações Financeiras (ITR) (1).pdf",
+        "arquivo_local": "dados_empresas/embraer/EMBJ3_2020_3T_ITR.pdf",
+        "sha256": "ad9c3743d350fe63dd45fdb292f24dd5e283ed533c7c9fba37042a0d71549c83",
+        "paginas_total": 122,
+        "paginas_identificacao": [
+          1
+        ]
+      },
+      {
+        "id": "E1",
+        "empresa": "Embraer",
+        "ticker": "EMBJ3",
+        "ticker_historico": "EMBR3",
+        "ano": 2020,
+        "periodo": "1T",
+        "tipo": "ITR",
+        "tipo_documental": "Formulário CVM ITR, versão 1; demonstrações individuais e consolidadas.",
+        "data_referencia": "2020-03-31",
+        "arquivo_anterior": "dados_empresas/embraer/Demonstrações Financeiras (ITR).pdf",
+        "arquivo_local": "dados_empresas/embraer/EMBJ3_2020_1T_ITR.pdf",
+        "sha256": "df927bc3fa79212f91b476b758dcbeabb016f1e9b84a937bd6931d7ff36f2423",
+        "paginas_total": 116,
+        "paginas_identificacao": [
+          1
+        ]
+      },
+      {
+        "id": "IA",
+        "empresa": "Itaú",
+        "ticker": "ITUB4",
+        "ticker_historico": "ITUB4",
+        "ano": 2020,
+        "periodo": "Anual",
+        "tipo": "DF_IFRS",
+        "tipo_documental": "Demonstrações contábeis completas em IFRS; inclui informações consolidadas e seções de análise.",
+        "data_referencia": "2020-12-31",
+        "arquivo_anterior": "dados_empresas/itau/demonstrações contábeis completas em IFRS (1).pdf",
+        "arquivo_local": "dados_empresas/itau/ITUB4_2020_Anual_DF_IFRS.pdf",
+        "sha256": "044eebc18bd9f6fdce7bb1511ceaa86b4e4626c4b1742f509bfa51148b2da67e",
+        "paginas_total": 149,
+        "paginas_identificacao": [
+          1,
+          21,
+          22
+        ]
+      },
+      {
+        "id": "I1",
+        "empresa": "Itaú",
+        "ticker": "ITUB4",
+        "ticker_historico": "ITUB4",
+        "ano": 2020,
+        "periodo": "1T",
+        "tipo": "DF_IFRS",
+        "tipo_documental": "Demonstrações contábeis completas em IFRS; inclui informações consolidadas e seções de análise.",
+        "data_referencia": "2020-03-31",
+        "arquivo_anterior": "dados_empresas/itau/demonstrações contábeis completas em IFRS.pdf",
+        "arquivo_local": "dados_empresas/itau/ITUB4_2020_1T_DF_IFRS.pdf",
+        "sha256": "bf87a5a23ca25eaa221f1887f2247dcdc19e85f02ba9de6ae8733e9a9e36ec94",
+        "paginas_total": 141,
+        "paginas_identificacao": [
+          1,
+          16
+        ]
+      },
+      {
+        "id": "I2019",
+        "empresa": "Itaú",
+        "ticker": "ITUB4",
+        "ticker_historico": "ITUB4",
+        "ano": 2019,
+        "periodo": "Anual",
+        "tipo": "DF_IFRS",
+        "tipo_documental": "Demonstrações contábeis completas em IFRS; inclui informações consolidadas e seções de análise.",
+        "data_referencia": "2019-12-31",
+        "arquivo_anterior": "dados_empresas/itau/demonstrações contábeis completas em IFRS2019.pdf",
+        "arquivo_local": "dados_empresas/itau/ITUB4_2019_Anual_DF_IFRS.pdf",
+        "sha256": "a43e03f5bddca812f6e7f74a38af9ca05e29736ee9a4229089c89470697b1d6c",
+        "paginas_total": 154,
+        "paginas_identificacao": [
+          1,
+          27,
+          28
+        ]
+      },
+      {
+        "id": "I3",
+        "empresa": "Itaú",
+        "ticker": "ITUB4",
+        "ticker_historico": "ITUB4",
+        "ano": 2020,
+        "periodo": "3T",
+        "tipo": "DF_IFRS",
+        "tipo_documental": "Demonstrações contábeis completas em IFRS; inclui informações consolidadas e seções de análise.",
+        "data_referencia": "2020-09-30",
+        "arquivo_anterior": "dados_empresas/itau/demonstrações contábeis completas em IFRS3.pdf",
+        "arquivo_local": "dados_empresas/itau/ITUB4_2020_3T_DF_IFRS.pdf",
+        "sha256": "1bc2036aa11dc18e9549dd7cb2382fc7b84fb71d9fe6b415cc60c6247a9fd22d",
+        "paginas_total": 144,
+        "paginas_identificacao": [
+          1,
+          15,
+          16
+        ]
+      },
+      {
+        "id": "P1",
+        "empresa": "Petrobras",
+        "ticker": "PETR4",
+        "ticker_historico": "PETR4",
+        "ano": 2020,
+        "periodo": "1T",
+        "tipo": "ITR",
+        "tipo_documental": "Informações financeiras trimestrais (ITR), individuais e consolidadas.",
+        "data_referencia": "2020-03-31",
+        "arquivo_anterior": "dados_empresas/petrobras/38cd6b6b-ca7b-41d7-82b6-9e411c3e1780_DFP - Reais - Port_1T2020.pdf",
+        "arquivo_local": "dados_empresas/petrobras/PETR4_2020_1T_ITR.pdf",
+        "sha256": "6ab03d70e9035fab98629d3858954a97d4ad9d578f7b762770aa6426501dfed4",
+        "paginas_total": 67,
+        "paginas_identificacao": [
+          1
+        ]
+      },
+      {
+        "id": "P3",
+        "empresa": "Petrobras",
+        "ticker": "PETR4",
+        "ticker_historico": "PETR4",
+        "ano": 2020,
+        "periodo": "3T",
+        "tipo": "ITR",
+        "tipo_documental": "Informações financeiras trimestrais (ITR), individuais e consolidadas.",
+        "data_referencia": "2020-09-30",
+        "arquivo_anterior": "dados_empresas/petrobras/Demonstrações Financeiras 3Q20.pdf",
+        "arquivo_local": "dados_empresas/petrobras/PETR4_2020_3T_ITR.pdf",
+        "sha256": "a96f56211bdcabbd48741bb05c78072187a7476ada5247d3a631874f810ecd25",
+        "paginas_total": 79,
+        "paginas_identificacao": [
+          1
+        ]
+      },
+      {
+        "id": "PA",
+        "empresa": "Petrobras",
+        "ticker": "PETR4",
+        "ticker_historico": "PETR4",
+        "ano": 2020,
+        "periodo": "Anual",
+        "tipo": "DFP",
+        "tipo_documental": "Demonstrações financeiras anuais individuais e consolidadas; DFP como categoria anual no nome padronizado.",
+        "data_referencia": "2020-12-31",
+        "arquivo_anterior": "dados_empresas/petrobras/Demonstrações Financeiras 4T20.pdf",
+        "arquivo_local": "dados_empresas/petrobras/PETR4_2020_Anual_DFP.pdf",
+        "sha256": "b0dfff46fdc3107020a0d3840bb6940e8ffa0d83dabe5102ca86191e0be25cfd",
+        "paginas_total": 151,
+        "paginas_identificacao": [
+          1
+        ]
+      },
+      {
+        "id": "P2019",
+        "empresa": "Petrobras",
+        "ticker": "PETR4",
+        "ticker_historico": "PETR4",
+        "ano": 2019,
+        "periodo": "Anual",
+        "tipo": "DFP",
+        "tipo_documental": "Demonstrações financeiras anuais individuais e consolidadas; DFP como categoria anual no nome padronizado.",
+        "data_referencia": "2019-12-31",
+        "arquivo_anterior": "dados_empresas/petrobras/demonstracoes_financeiras_em_r$_4t19.pdf",
+        "arquivo_local": "dados_empresas/petrobras/PETR4_2019_Anual_DFP.pdf",
+        "sha256": "e777664dafa2dccfabf12dc7fe2279431cae0d37d0a5969d77350c6445d17950",
+        "paginas_total": 164,
+        "paginas_identificacao": [
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "id": "S2019",
+        "empresa": "Suzano",
+        "ticker": "SUZB3",
+        "ticker_historico": "SUZB3",
+        "ano": 2019,
+        "periodo": "Anual",
+        "tipo": "DFP",
+        "tipo_documental": "Demonstrações financeiras anuais individuais e consolidadas; DFP como categoria anual no nome padronizado. Inclui release de resultados ao final.",
+        "data_referencia": "2019-12-31",
+        "arquivo_anterior": "dados_empresas/suzano/13986_736756..pdf",
+        "arquivo_local": "dados_empresas/suzano/SUZB3_2019_Anual_DFP.pdf",
+        "sha256": "1066ef36cd7f81595bfa45f942a12e3fc48d2d11039eddfc1cd2721ee19c352d",
+        "paginas_total": 181,
+        "paginas_identificacao": [
+          1
+        ]
+      },
+      {
+        "id": "S1",
+        "empresa": "Suzano",
+        "ticker": "SUZB3",
+        "ticker_historico": "SUZB3",
+        "ano": 2020,
+        "periodo": "1T",
+        "tipo": "ITR",
+        "tipo_documental": "Informações financeiras trimestrais (ITR), individuais e consolidadas. Inclui release de resultados ao final.",
+        "data_referencia": "2020-03-31",
+        "arquivo_anterior": "dados_empresas/suzano/2020-03-ITR-PT_BOVESPA-05.05.2020_V7_VLIMPA-Release.pdf",
+        "arquivo_local": "dados_empresas/suzano/SUZB3_2020_1T_ITR.pdf",
+        "sha256": "0e9bef40ada313eda3a8fdf171d88515ee695a95c6f215a5558ec635a2ee179a",
+        "paginas_total": 121,
+        "paginas_identificacao": [
+          1
+        ]
+      },
+      {
+        "id": "SA",
+        "empresa": "Suzano",
+        "ticker": "SUZB3",
+        "ticker_historico": "SUZB3",
+        "ano": 2020,
+        "periodo": "Anual",
+        "tipo": "DFP",
+        "tipo_documental": "Demonstrações financeiras anuais individuais e consolidadas; DFP como categoria anual no nome padronizado. Inclui release de resultados ao final.",
+        "data_referencia": "2020-12-31",
+        "arquivo_anterior": "dados_empresas/suzano/2020-12-DFP2020-PT_BOVESPA_09.02.2021_V8_FINAL_DF-RA-Release.pdf",
+        "arquivo_local": "dados_empresas/suzano/SUZB3_2020_Anual_DFP.pdf",
+        "sha256": "39d4cc28f9f4881bcd47ced9b018daf0efbbd90bec18b61e2d46833c5691ae88",
+        "paginas_total": 189,
+        "paginas_identificacao": [
+          1
+        ]
+      },
+      {
+        "id": "S3",
+        "empresa": "Suzano",
+        "ticker": "SUZB3",
+        "ticker_historico": "SUZB3",
+        "ano": 2020,
+        "periodo": "3T",
+        "tipo": "ITR",
+        "tipo_documental": "Informações financeiras trimestrais (ITR), individuais e consolidadas. Inclui release de resultados ao final.",
+        "data_referencia": "2020-09-30",
+        "arquivo_anterior": "dados_empresas/suzano/2020-3ITR-PT-Suzano-S.A._Versão-Publicacao-Release_CVM.pdf",
+        "arquivo_local": "dados_empresas/suzano/SUZB3_2020_3T_ITR.pdf",
+        "sha256": "539ded418e28c2df182f61b38b3ecabc416362322ae4fc1cfc44dc22f7c9767e",
+        "paginas_total": 124,
+        "paginas_identificacao": [
+          1
+        ]
+      }
+    ],
+    "duplicatas_sha256": [],
+    "observacao_duplicatas": "20 hashes distintos nos 20 documentos de dados_empresas/. O anual IFRS 2019 de 169 páginas em dados/fontes_ddm_itub4/ é outra edição, diferente do PDF de 154 páginas do acervo; suas referências e páginas foram preservadas.",
+    "preservacao": "PDFs somente movimentados. Números de páginas, datas, unidades e metodologia previamente cadastrados preservados.",
+    "consulta_links_utc": "2026-11-29T16:52:03.289125+00:00",
+    "validacao": {
+      "pdfs_movidos": 20,
+      "hashes_sha256_preservados": 20,
+      "duplicatas_exatas": 0,
+      "notebooks_executados": [
+        "notebooks/02_indicadores_fundamentalistas.ipynb",
+        "notebooks/03_valuation_ddm_itub4.ipynb",
+        "entrega/Projeto_Final.ipynb"
+      ],
+      "execucao": "Antes e depois da renomeação, em kernels novos, com acesso à rede externa bloqueado; cópias temporárias com as mesmas bases locais.",
+      "resultados": "Comparação exata dos indicadores, DDM, matrizes, cenários, pesos, Sharpes e backtesting; sem diferenças numéricas.",
+      "codigo": "AST de todas as células comparado, permitindo apenas as substituições dos caminhos de PDFs; fórmulas e números preservados.",
+      "saidas": "Todas as saídas já salvas dos três notebooks preservadas. Na execução limpa, somente UUIDs HTML do Styler e endereços de objetos variam.",
+      "graficos": "Cinco PNGs da entrega e cinco imagens embutidas preservados; os cinco PNGs gerados nas execuções anterior e posterior são idênticos byte a byte.",
+      "referencias": "Todos os arquivos locais dos dois manifestos existem; hashes dos PDFs conferidos. Páginas, datas e unidades das fontes já cadastradas preservadas.",
+      "links_anuais_2019": "Vulcabras, Itaú, Petrobras e Suzano: PDF oficial com SHA-256 idêntico ao local. Embraer: link direto da edição local não confirmado (central de RI com HTTP 403); página oficial e comprovação de divulgação mantidas.",
+      "commit": "Não realizado."
+    }
   }
 }
