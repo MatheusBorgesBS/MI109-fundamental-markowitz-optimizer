@@ -35,6 +35,18 @@ Each run writes separate files and source information to `entrega/coletas_novas/
 
 Calibration uses daily returns from 2018 through December 30, 2020. Scenario A allows zero weights; Scenario B requires at least 1% in each stock. Both prohibit short selling and use the same estimated returns, covariance matrix and risk-free rate.
 
+The adjusted price series below start at 100 on January 2, 2018, allowing their relative performance to be compared without changing the estimation inputs.
+
+![Adjusted price series used for calibration, normalized to 100](entrega/graficos/series_2018_2020.png)
+
+The notebook also displays the daily covariance matrix used in optimization as a table and the heatmap below. Diagonal entries are variances; values are in squared decimal returns, without annualization.
+
+![Covariance matrix of daily returns from 2018–2020](entrega/graficos/matriz_covariancia.png)
+
+The correlation matrix follows, showing the linear association between the same returns, with ones on the diagonal and a scale from −1 to 1.
+
+![Correlation matrix of daily returns from 2018–2020](entrega/graficos/matriz_correlacao.png)
+
 The estimated maximum annualized Sharpe ratios are **1.095724** for A and **1.082685** for B. The point clouds illustrate feasible portfolios; optimization determines the weights.
 
 ![Efficient frontiers for both Markowitz scenarios](entrega/graficos/fronteira_eficiente.png)
@@ -58,4 +70,4 @@ The ITUB4 dividend discount model estimates **R$ 51.1486 per share**, compared w
 
 [dados/](dados/) preserves the full historical data and source files; [dados_empresas/](dados_empresas/) contains the official company statements. Source manifests record URLs, dates, units and hashes. Prices are retrospectively adjusted; returns from 2021–2025 are not used to estimate portfolio weights.
 
-The `entrega/` folder is self-contained. The locally generated `Projeto_Financeiro_Entrega.zip` includes the final notebook, its requirements, seven input files, two figures, and the optional collection script with separate collection requirements. New collections are excluded. The ZIP and its extracted local copy are excluded from Git. Company PDFs and auxiliary source files remain in the repository for auditing and are not required to run the submission.
+The `entrega/` folder is self-contained. The locally generated `Projeto_Financeiro_Entrega.zip` includes the final notebook, its requirements, seven input files, five figures, and the optional collection script with separate collection requirements. New collections are excluded. The ZIP and its extracted local copy are excluded from Git. Company PDFs and auxiliary source files remain in the repository for auditing and are not required to run the submission.

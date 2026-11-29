@@ -35,6 +35,18 @@ Cada execução grava arquivos separados e suas fontes em `entrega/coletas_novas
 
 A calibração utiliza retornos diários de 2018 até 30/12/2020. O cenário A permite pesos zero; o cenário B exige pelo menos 1% em cada ação. Ambos proíbem vendas a descoberto e utilizam as mesmas estimativas de retorno, matriz de covariância e taxa livre de risco.
 
+As séries de preços ajustados abaixo começam em 100 em 02/01/2018, permitindo comparar sua evolução relativa sem alterar os dados usados na estimação.
+
+![Séries de preços ajustados da calibração, normalizadas em 100](entrega/graficos/series_2018_2020.png)
+
+O notebook também exibe a matriz de covariância diária usada na otimização, em tabela e no mapa de calor abaixo. A diagonal contém as variâncias; os valores estão em retorno decimal ao quadrado, sem anualização.
+
+![Matriz de covariância dos retornos diários de 2018–2020](entrega/graficos/matriz_covariancia.png)
+
+Na sequência, a matriz de correlação mostra a associação linear entre os mesmos retornos, com diagonal igual a 1 e escala de −1 a 1.
+
+![Matriz de correlação dos retornos diários de 2018–2020](entrega/graficos/matriz_correlacao.png)
+
 Os índices de Sharpe máximos anualizados estimados são **1,095724** no A e **1,082685** no B. As nuvens ilustram carteiras viáveis; os pesos são determinados pela otimização.
 
 ![Fronteiras eficientes dos dois cenários de Markowitz](entrega/graficos/fronteira_eficiente.png)
@@ -58,4 +70,4 @@ O modelo de desconto de dividendos de ITUB4 estima **R$ 51,1486 por ação**, co
 
 [dados/](dados/) preserva as bases históricas e as fontes completas; [dados_empresas/](dados_empresas/) contém os demonstrativos oficiais das empresas. Os manifestos registram URLs, datas, unidades e hashes. Os preços são retrospectivamente ajustados; retornos de 2021–2025 não entram na estimação dos pesos.
 
-A pasta `entrega/` é independente. O arquivo local `Projeto_Financeiro_Entrega.zip` contém o notebook final, suas dependências, sete dados, dois gráficos e o script opcional com dependências de coleta separadas. Novas coletas ficam fora do pacote. O ZIP e sua cópia extraída local ficam fora do Git. Os PDFs empresariais e as fontes auxiliares permanecem no repositório para auditoria e não são necessários para executar a entrega.
+A pasta `entrega/` é independente. O arquivo local `Projeto_Financeiro_Entrega.zip` contém o notebook final, suas dependências, sete dados, cinco gráficos e o script opcional com dependências de coleta separadas. Novas coletas ficam fora do pacote. O ZIP e sua cópia extraída local ficam fora do Git. Os PDFs empresariais e as fontes auxiliares permanecem no repositório para auditoria e não são necessários para executar a entrega.
