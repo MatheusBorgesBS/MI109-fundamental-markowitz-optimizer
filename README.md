@@ -16,7 +16,7 @@ python -m pip install -r requirements.txt
 python -m jupyterlab
 ```
 
-Open `Projeto_Final.ipynb` and restart the kernel before running all cells. Installing dependencies may require internet; the calculations run entirely offline using the seven files in `entrega/dados/`. No other notebook needs to be executed first.
+Open `Projeto_Final.ipynb` and restart the kernel before running all cells. Installing dependencies may require internet; the calculations run entirely offline using the eight input files in `entrega/dados/`. No other notebook needs to be executed first.
 
 Figures are displayed in the notebook and saved at 300 dpi in `entrega/graficos/`. Running the notebook again overwrites the same PNG files.
 
@@ -70,4 +70,4 @@ The ITUB4 dividend discount model estimates **R$ 51.1486 per share**, compared w
 
 [dados/](dados/) preserves the full historical data and source files; [dados_empresas/](dados_empresas/) contains the official company statements. Source manifests record URLs, dates, units and hashes. Prices are retrospectively adjusted; returns from 2021–2025 are not used to estimate portfolio weights.
 
-The `entrega/` folder is self-contained. The locally generated `Projeto_Financeiro_Entrega.zip` includes the final notebook, its requirements, seven input files, five figures, and the optional collection script with separate collection requirements. New collections are excluded. The ZIP and its extracted local copy are excluded from Git. Company PDFs and auxiliary source files remain in the repository for auditing and are not required to run the submission.
+The `entrega/` folder is self-contained. The locally generated `Projeto_Financeiro_Entrega.zip` includes the final notebook, its requirements, eight input files, archived sources for the supplementary ITUB4 price comparison through November 27, 2026, five figures, and the optional collection script with separate collection requirements. New collections are excluded. The ZIP and its extracted local copy are excluded from Git. Company PDFs and auxiliary source files remain in the repository for auditing and are not required to run the submission.

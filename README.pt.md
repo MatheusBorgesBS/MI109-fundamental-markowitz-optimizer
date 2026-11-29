@@ -16,7 +16,7 @@ python -m pip install -r requirements.txt
 python -m jupyterlab
 ```
 
-Abra `Projeto_Final.ipynb`, reinicie o kernel e execute todas as células. A instalação das dependências pode exigir internet; os cálculos executam inteiramente offline com os sete arquivos em `entrega/dados/`. Não é necessário executar outro notebook antes.
+Abra `Projeto_Final.ipynb`, reinicie o kernel e execute todas as células. A instalação das dependências pode exigir internet; os cálculos executam inteiramente offline com os oito arquivos de entrada em `entrega/dados/`. Não é necessário executar outro notebook antes.
 
 Os gráficos aparecem no notebook e são salvos a 300 dpi em `entrega/graficos/`. Uma nova execução sobrescreve os mesmos arquivos PNG.
 
@@ -70,4 +70,4 @@ O modelo de desconto de dividendos de ITUB4 estima **R$ 51,1486 por ação**, co
 
 [dados/](dados/) preserva as bases históricas e as fontes completas; [dados_empresas/](dados_empresas/) contém os demonstrativos oficiais das empresas. Os manifestos registram URLs, datas, unidades e hashes. Os preços são retrospectivamente ajustados; retornos de 2021–2025 não entram na estimação dos pesos.
 
-A pasta `entrega/` é independente. O arquivo local `Projeto_Financeiro_Entrega.zip` contém o notebook final, suas dependências, sete dados, cinco gráficos e o script opcional com dependências de coleta separadas. Novas coletas ficam fora do pacote. O ZIP e sua cópia extraída local ficam fora do Git. Os PDFs empresariais e as fontes auxiliares permanecem no repositório para auditoria e não são necessários para executar a entrega.
+A pasta `entrega/` é independente. O arquivo local `Projeto_Financeiro_Entrega.zip` contém o notebook final, suas dependências, oito arquivos de entrada, as fontes arquivadas da comparação histórica de ITUB4 até 27/11/2026, cinco gráficos e o script opcional com dependências de coleta separadas. Novas coletas ficam fora do pacote. O ZIP e sua cópia extraída local ficam fora do Git. Os PDFs empresariais e as fontes auxiliares permanecem no repositório para auditoria e não são necessários para executar a entrega.

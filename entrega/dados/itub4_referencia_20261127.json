@@ -1,0 +1,111 @@
+{
+  "consulta_utc": "2026-11-29T17:21:42.697012+00:00",
+  "finalidade": "Observação histórica complementar em novembro de 2026. Não recalibra o DDM de 30/12/2020.",
+  "cotacao": {
+    "ticker": "ITUB4",
+    "data": "2026-11-27",
+    "moeda": "BRL",
+    "preco_fechamento_nominal": 42.73,
+    "tipo": "Último preço (PREULT), sem ajuste retroativo por proventos",
+    "pregao_com_negociacao": true,
+    "numero_negocios": 77917,
+    "quantidade_acoes_negociadas": 41171200,
+    "volume_financeiro_brl": 1785578432.0,
+    "bdi": "02",
+    "mercado": "010",
+    "fator_cotacao": 1,
+    "fonte_url": "https://bvmf.bmfbovespa.com.br/InstDados/SerHist/COTAHIST_D27112026.ZIP",
+    "sha256_zip": "e01c7ce1a66c1f7769e229e8a1b58bc2fc26425a1011bd380c1066a59069c2c7",
+    "membro_zip": "COTAHIST_D27112026.TXT",
+    "linha_membro_zip": 1469,
+    "campo_preco": "PREULT: posições 109–121, dividir por 100; fator de cotação 1.",
+    "recorte_local": "fontes_itub4_2026/cotahist_b3_20261127_itub4.txt",
+    "sha256_recorte": "8b8039348c190be1da46f7a0c70e6734f1fea78d07f7787f355ff9f75ec296c5",
+    "arquivo_zip_local": "fontes_itub4_2026/COTAHIST_D27112026.ZIP"
+  },
+  "eventos": [
+    {
+      "tipo": "Cisão XPart/XP",
+      "data_documento": "2021-10-02",
+      "data_ex": "2021-10-04",
+      "ajuste_referencia_itub4_percentual": -17.54,
+      "fator_preco_aproximado": 0.8246,
+      "url": "https://api.mziq.com/mzfilemanager/v2/d/42787847-4cf6-4461-94a5-40ed237dca33/00687309-bc7c-495f-acf0-a62876a68465?origin=1",
+      "paginas": [
+        1
+      ],
+      "sha256_pdf": "ff7d7f6d1c4650437c1dc8e8aa0e677a3e10a53046ffebdcbcbb5675d81f2989",
+      "observacao": "Distribuição de valores mobiliários vinculados à XP. O fator é calculado a partir do percentual arredondado informado pelo emissor; não é desdobramento da ITUB4.",
+      "arquivo_local": "fontes_itub4_2026/ITUB4_20211002_Cisao_XPart_XP.pdf"
+    },
+    {
+      "tipo": "Bonificação",
+      "data_documento": "2025-02-05",
+      "data_com": "2025-03-17",
+      "data_ex": "2025-03-18",
+      "data_credito": "2025-03-20",
+      "percentual": 10,
+      "fator_quantidade": 1.1,
+      "url": "https://api.mziq.com/mzfilemanager/v2/d/42787847-4cf6-4461-94a5-40ed237dca33/56a75ab4-05fa-a76a-96a1-2124c1766fc1?origin=1",
+      "paginas": [
+        1
+      ],
+      "sha256_pdf": "f4c7bcb735219adb3eb07e161da3c99c4f26036b5c845d42a8c243160d33a106",
+      "arquivo_local": "fontes_itub4_2026/ITUB4_20250205_Bonificacao_10pct.pdf"
+    },
+    {
+      "tipo": "Bonificação",
+      "data_documento": "2025-12-18",
+      "data_com_brasil": "2025-12-23",
+      "data_ex_brasil": "2025-12-26",
+      "data_credito_brasil": "2025-12-30",
+      "percentual": 3,
+      "fator_quantidade": 1.03,
+      "url": "https://api.mziq.com/mzfilemanager/v2/d/42787847-4cf6-4461-94a5-40ed237dca33/122cd9d9-8761-7cf7-b613-d7d61eef10f7?origin=2",
+      "paginas": [
+        1,
+        2
+      ],
+      "sha256_pdf": "61052ca0992c21a2d67edc0f8faac5d815a9f4797d15c295d27fb4633b814519",
+      "arquivo_local": "fontes_itub4_2026/ITUB4_20251218_Bonificacao_3pct.pdf"
+    }
+  ],
+  "historico_eventos": {
+    "url_oficial": "https://www.itau.com.br/relacoes-com-investidores/informacoes-ao-mercado/recompra/",
+    "url_alternativa_arquivada": "https://migr-itau.mz-customers.com/relacoes-com-investidores/informacoes-ao-mercado/recompra/",
+    "sha256_html": "21c0a47231bf01546ead5c703ddf17cb6a936335bfb6b28b62ac1c0523f8571d",
+    "resultado": "Cisão de 2021 e duas bonificações de 2025; sem outro desdobramento no período no histórico consultado.",
+    "arquivo_local": "fontes_itub4_2026/itau_historico_eventos.html"
+  },
+  "comparacao_historica_preco": {
+    "data_inicial": "2020-12-30",
+    "data_final": "2026-11-27",
+    "cotacao_inicial_nominal_brl": 31.63,
+    "fator_bonificacoes": 1.133,
+    "fator_cisao_aproximado": 0.8246,
+    "formula_base": "31.63 * (1 - 0.1754) / (1.10 * 1.03)",
+    "base_inicial_ajustada_aproximada_brl": 23.020386584289497,
+    "cotacao_final_nominal_brl": 42.73,
+    "variacao_aproximada_percentual": 85.61808179694746,
+    "interpretacao": "Variação nominal de uma referência de cotação ajustada por cisão e bonificações; não é retorno total de uma carteira. Não inclui dividendos/JCP em dinheiro, reinvestimento, tributação, inflação ou o acompanhamento posterior da posição em XP. O ajuste da cisão evita tratar a transferência de valor como queda integral do banco; não mede o patrimônio total de quem conservou os valores mobiliários distribuídos."
+  },
+  "ddm_2020_preservado": {
+    "retorno_exigido_brl_percentual_arredondado": 9.6292,
+    "crescimento_sustentavel_percentual_arredondado": 5.4891,
+    "preco_justo_brl_arredondado": 51.1486,
+    "cotacao_historica_brl": 31.63,
+    "diferenca_original_percentual_arredondada": 61.709,
+    "restricao": "Nenhum preço ou evento posterior é entrada do modelo; não calcular preço justo de 2026 nem desconto/potencial de valorização de 2026 a partir do preço justo de 2020."
+  },
+  "registrado_utc": "2026-11-29T17:29:18.538182+00:00",
+  "cotacao_inicial": {
+    "ticker": "ITUB4",
+    "data": "2020-12-30",
+    "preco_fechamento_nominal": 31.63,
+    "moeda": "BRL",
+    "fonte_url": "https://bvmf.bmfbovespa.com.br/InstDados/SerHist/COTAHIST_A2020.ZIP",
+    "localizacao_dos_dados": "Linha 2 do recorte preservado em dados/fontes_fundamentalistas/cotahist_b3_20201230_cinco_acoes.txt; PREULT, posições 109–121 /100. Mesma cotação histórica usada no DDM original.",
+    "sha256_recorte_cinco_acoes": "6bf5cd48d1bdc3941b8d70933b2c6551c4aa135b3a03831cccf1caab945015ed"
+  },
+  "integracao": "Leitura somente deste JSON para a tabela histórica complementar; não alimenta DDM, fundamentos, Markowitz ou backtesting. Caminhos dos documentos arquivados são relativos a entrega/dados/."
+}
