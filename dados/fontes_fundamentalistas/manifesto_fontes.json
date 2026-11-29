@@ -116,5 +116,22 @@
       "observacao": "Documento fornecido no projeto; não duplicado."
     }
   ],
-  "paginas_pdf": "Páginas contadas a partir da capa como página 1; a numeração impressa é identificada quando diferente."
+  "paginas_pdf": "Páginas contadas a partir da capa como página 1; a numeração impressa é identificada quando diferente.",
+  "metodologia_indicadores_atual": {
+    "classificacao": "Análise retrospectiva do exercício completo de 2020; demonstrações anuais divulgadas em 2021.",
+    "data_cotacoes": "2020-12-30",
+    "market_cap": "Cotações nominais de 30/12/2020 × quantidades originais verificadas, excluindo tesouraria; ON+PN quando aplicável.",
+    "roe": "Lucro anual de 2020 atribuível aos controladores / PL final de 31/12/2020 atribuível aos controladores.",
+    "pl": "Market Cap total / lucro anual de 2020 dos controladores; NaN quando o lucro é zero ou negativo.",
+    "dy": "Dividendos e JCP brutos efetivamente pagos em 2020 / cotação nominal de 30/12/2020, conforme os históricos oficiais preservados.",
+    "crescimento_receita": "Receita consolidada anual de 2020 / receita anual de 2019 − 1; Itaú: Produto Bancário IFRS antes das perdas esperadas.",
+    "documentos_contabeis_anuais": [
+      "VA",
+      "EA",
+      "IA",
+      "PA",
+      "SA"
+    ],
+    "relacao_com_simulacao": "Indicadores retrospectivos; não são apresentados como informações disponíveis na decisão de 30/12/2020 e não determinam os pesos das carteiras."
+  }
 }
