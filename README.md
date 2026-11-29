@@ -20,6 +20,17 @@ Open `Projeto_Final.ipynb` and restart the kernel before running all cells. Inst
 
 Figures are displayed in the notebook and saved at 300 dpi in `entrega/graficos/`. Running the notebook again overwrites the same PNG files.
 
+### Optional data collection
+
+[coleta_dados.py](entrega/coleta_dados.py) demonstrates the Yahoo Finance and official BCB API requests used for prices, CDI and the Selic target. From `entrega/`, with internet access:
+
+```bash
+python -m pip install -r requirements-coleta.txt
+python coleta_dados.py
+```
+
+Each run writes separate files and source information to `entrega/coletas_novas/<UTC timestamp>/`, without overwriting validated inputs. Adjusted prices may be revised retrospectively. The script records the EMBR3 → EMBJ3 ticker change and queries the history under the current symbol. Running it is optional; the notebook does not read its outputs.
+
 ## Results
 
 Calibration uses daily returns from 2018 through December 30, 2020. Scenario A allows zero weights; Scenario B requires at least 1% in each stock. Both prohibit short selling and use the same estimated returns, covariance matrix and risk-free rate.
@@ -47,4 +58,4 @@ The ITUB4 dividend discount model estimates **R$ 51.1486 per share**, compared w
 
 [dados/](dados/) preserves the full historical data and source files; [dados_empresas/](dados_empresas/) contains the official company statements. Source manifests record URLs, dates, units and hashes. Prices are retrospectively adjusted; returns from 2021–2025 are not used to estimate portfolio weights.
 
-The `entrega/` folder is self-contained. The locally generated `Projeto_Financeiro_Entrega.zip` includes only the final notebook, requirements, seven input files and two figures. The ZIP and its extracted local copy are excluded from Git. Company PDFs and auxiliary source files remain in the repository for auditing and are not required to run the submission.
+The `entrega/` folder is self-contained. The locally generated `Projeto_Financeiro_Entrega.zip` includes the final notebook, its requirements, seven input files, two figures, and the optional collection script with separate collection requirements. New collections are excluded. The ZIP and its extracted local copy are excluded from Git. Company PDFs and auxiliary source files remain in the repository for auditing and are not required to run the submission.

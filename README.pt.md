@@ -20,6 +20,17 @@ Abra `Projeto_Final.ipynb`, reinicie o kernel e execute todas as células. A ins
 
 Os gráficos aparecem no notebook e são salvos a 300 dpi em `entrega/graficos/`. Uma nova execução sobrescreve os mesmos arquivos PNG.
 
+### Coleta opcional
+
+[coleta_dados.py](entrega/coleta_dados.py) demonstra as consultas ao Yahoo Finance e às APIs oficiais do BCB para preços, CDI e meta Selic. Na pasta `entrega/`, com internet:
+
+```bash
+python -m pip install -r requirements-coleta.txt
+python coleta_dados.py
+```
+
+Cada execução grava arquivos separados e suas fontes em `entrega/coletas_novas/<data UTC>/`, sem substituir as entradas validadas. Preços ajustados podem sofrer revisões retrospectivas. O script registra a mudança EMBR3 → EMBJ3 e consulta o histórico pelo identificador atual. Executá-lo é opcional; o notebook não lê suas saídas.
+
 ## Resultados
 
 A calibração utiliza retornos diários de 2018 até 30/12/2020. O cenário A permite pesos zero; o cenário B exige pelo menos 1% em cada ação. Ambos proíbem vendas a descoberto e utilizam as mesmas estimativas de retorno, matriz de covariância e taxa livre de risco.
@@ -47,4 +58,4 @@ O modelo de desconto de dividendos de ITUB4 estima **R$ 51,1486 por ação**, co
 
 [dados/](dados/) preserva as bases históricas e as fontes completas; [dados_empresas/](dados_empresas/) contém os demonstrativos oficiais das empresas. Os manifestos registram URLs, datas, unidades e hashes. Os preços são retrospectivamente ajustados; retornos de 2021–2025 não entram na estimação dos pesos.
 
-A pasta `entrega/` é independente. O arquivo local `Projeto_Financeiro_Entrega.zip` contém somente o notebook final, dependências, sete dados e dois gráficos. O ZIP e sua cópia extraída local ficam fora do Git. Os PDFs empresariais e as fontes auxiliares permanecem no repositório para auditoria e não são necessários para executar a entrega.
+A pasta `entrega/` é independente. O arquivo local `Projeto_Financeiro_Entrega.zip` contém o notebook final, suas dependências, sete dados, dois gráficos e o script opcional com dependências de coleta separadas. Novas coletas ficam fora do pacote. O ZIP e sua cópia extraída local ficam fora do Git. Os PDFs empresariais e as fontes auxiliares permanecem no repositório para auditoria e não são necessários para executar a entrega.
