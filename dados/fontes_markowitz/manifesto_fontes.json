@@ -32,5 +32,11 @@
     "01_selecao_triagem.ipynb": "319e1e7e6368dd3dea075fa458181431111ca99741ae4f4a30e9525a31f388a6",
     "dados/fontes_markowitz/calendario_b3_2018_2020.csv": "ffe4aba1d0188ca5d00edba083f1330d45164b196a5962cfab202c2726372e8a",
     "dados/fontes_markowitz/selic_meta_20201230_bcb.json": "dabc521ded237d446edea2c21120b2f5f13d551ff77e4a3889db000dd8deffc8"
-  }
+  },
+  "notebook_atual": {
+    "arquivo": "notebooks/01_selecao_triagem.ipynb",
+    "sha256": "291a97a975170f294a160364507969a07ca43b9e235b2e100b26c52ae35cd429",
+    "ajuste": "Notebooks movidos da raiz para notebooks/; somente caminhos e instruções de localização foram ajustados."
+  },
+  "nota_reorganizacao": "A referência antiga ao notebook em hashes_sha256 permanece como registro histórico anterior ao ajuste dos caminhos. Dados, calendário, taxas e seus hashes foram preservados."
 }
