@@ -1,0 +1,40 @@
+{
+  "coleta_utc": "2026-11-29T00:36:09+00:00",
+  "fontes": [
+    {
+      "arquivo": "dados/fontes_backtesting/cdi_sgs12_2020_2025.json",
+      "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.12/dados?formato=json&dataInicial=30/12/2020&dataFinal=31/12/2025",
+      "observacoes": 1258,
+      "unidade": "% a.d.",
+      "sha256": "669b5354a0c9d2f59c8007018e430c440eb850f5692729480fb8cc26f4dca822"
+    },
+    {
+      "arquivo": "dados/fontes_backtesting/precos_yahoo_2020_2025.csv",
+      "fonte": "Yahoo Finance via yfinance",
+      "versao_yfinance": "1.7.0",
+      "inicio": "2020-12-30",
+      "fim_exclusivo": "2026-01-01",
+      "auto_adjust": false,
+      "actions": true,
+      "tickers": [
+        "VULC3.SA",
+        "EMBJ3.SA",
+        "ITUB4.SA",
+        "PETR4.SA",
+        "SUZB3.SA",
+        "^BVSP"
+      ],
+      "observacoes": 1247,
+      "urls": {
+        "VULC3.SA": "https://finance.yahoo.com/quote/VULC3.SA/history/",
+        "EMBJ3.SA": "https://finance.yahoo.com/quote/EMBJ3.SA/history/",
+        "ITUB4.SA": "https://finance.yahoo.com/quote/ITUB4.SA/history/",
+        "PETR4.SA": "https://finance.yahoo.com/quote/PETR4.SA/history/",
+        "SUZB3.SA": "https://finance.yahoo.com/quote/SUZB3.SA/history/",
+        "^BVSP": "https://finance.yahoo.com/quote/^BVSP/history/"
+      },
+      "sha256": "75c3457ac2e22c1c66bfa9b363660cb1f3cbf095dc6fa96bfc086cf8a708221f"
+    }
+  ],
+  "observacao": "Nova coleta apenas para teste fora da amostra 2021–2025, com fechamento-base de 30/12/2020 na mesma escala ajustada da coleta; calibração não foi baixada nem alterada."
+}

@@ -1,0 +1,36 @@
+{
+  "consulta_utc": "2026-11-29T00:20:38+00:00",
+  "arquivo_local": "dados/fontes_markowitz/selic_meta_20201230_bcb.json",
+  "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados?formato=json&dataInicial=30/12/2020&dataFinal=30/12/2020",
+  "descricao": "Banco Central do Brasil, SGS série 432: meta Selic, % a.a., observação de 30/12/2020 = 2,00.",
+  "url_comunicado": "https://www.bcb.gov.br/controleinflacao/comunicadoscopom/17268",
+  "data_decisao_copom": "2020-12-09",
+  "arquivos_existentes": {
+    "snapshot": "dados/base_yahoo_triagem_preservada.csv",
+    "proveniencia": "dados/proveniencia_b3_20201120.json",
+    "notebook_tratamento": "01_selecao_triagem.ipynb"
+  },
+  "calendario": {
+    "arquivo": "dados/fontes_markowitz/calendario_b3_2018_2020.csv",
+    "origem": "Reprodução exata do calendário da seção Aplicação dos critérios eliminatórios do notebook 01, sem alterar a definição dos feriados. 245/248/249 pregões por ano; 742 no total.",
+    "urls": [
+      "https://www.b3.com.br/data/files/78/01/95/E5/33AEF5103EE99DF5790D8AA8/OC%20021-2017-DO_Feriados%202018_v6_R2.pdf",
+      "https://www.b3.com.br/data/files/AF/A3/17/B1/13E97610F157B776AC094EA8/OC%20049-2018-VOP%20Feriados%202019_v7%20R_2.pdf",
+      "https://www.b3.com.br/data/files/E3/71/68/4F/EB74E610BB692DD6AC094EA8/OC%20084-2019%20Calend%C3%A1rio%202020%20-%20Feriados.pdf",
+      "https://www.b3.com.br/data/files/0B/D3/7F/D1/83592710547B5127AC094EA8/OC%20072-2020%20PRE%20%20Funcionamento%20da%20B3%20em%2011_06%2009_07%20e%2020_11.pdf"
+    ]
+  },
+  "observacoes": [
+    "Não houve download de preços. Adj Close e critérios de 01 foram preservados.",
+    "A referência EMBJ3 é apenas o identificador atual da série EMBR3, não uma ação diferente.",
+    "Snapshot Yahoo coletado em 2026 contém ajustes retrospectivos da fonte. Não se substituem os ajustes existentes: todos os preços e retornos usados pertencem à janela 2018–30/12/2020. O snapshot não é uma versão arquivada em 2020.",
+    "Selic meta é uma aproximação bruta nominal em BRL para taxa livre de risco, não retorno líquido garantido de um instrumento. Não se usa CAPM nem taxa média realizada no período."
+  ],
+  "hashes_sha256": {
+    "dados/base_yahoo_triagem_preservada.csv": "cfcbf9cf7b80f610b7944420c03cb10f69af686538ced1a809c110720396448d",
+    "dados/proveniencia_b3_20201120.json": "0728b73b75c0a6dfaba301b85e306e38d75e96a71673a5bd9b89d2c57ccb9425",
+    "01_selecao_triagem.ipynb": "319e1e7e6368dd3dea075fa458181431111ca99741ae4f4a30e9525a31f388a6",
+    "dados/fontes_markowitz/calendario_b3_2018_2020.csv": "ffe4aba1d0188ca5d00edba083f1330d45164b196a5962cfab202c2726372e8a",
+    "dados/fontes_markowitz/selic_meta_20201230_bcb.json": "dabc521ded237d446edea2c21120b2f5f13d551ff77e4a3889db000dd8deffc8"
+  }
+}
